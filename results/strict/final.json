@@ -1,0 +1,739 @@
+{
+ "alphas": {
+  "raw": 0.6,
+  "corrected": 0.4,
+  "coupling": 0.6,
+  "both": 0.6
+ },
+ "strict_graph_build_seconds": 0.9178366321139038,
+ "ms_per_query": {
+  "text_and_cocitation": 1.0472065578214824,
+  "coupling": 3.863484080415219
+ },
+ "test": {
+  "MostPop": {
+   "mrr": 0.09108364741158181,
+   "hr10": 0.174,
+   "ndcg10": 0.10254270747008294
+  },
+  "Text": {
+   "mrr": 0.27687279403979653,
+   "hr10": 0.449,
+   "ndcg10": 0.30906373741213417
+  },
+  "Text+raw": {
+   "mrr": 0.6534461664714925,
+   "hr10": 0.7765,
+   "ndcg10": 0.6797754868652948
+  },
+  "Text+corrected": {
+   "mrr": 0.6130661902487587,
+   "hr10": 0.771,
+   "ndcg10": 0.6480601648384424
+  },
+  "Text+coupling": {
+   "mrr": 0.5548896192117276,
+   "hr10": 0.7035,
+   "ndcg10": 0.5863870322443001
+  },
+  "Text+both": {
+   "mrr": 0.6917595503178027,
+   "hr10": 0.841,
+   "ndcg10": 0.7258307107889688
+  }
+ },
+ "ci_vs_text": {
+  "MostPop": [
+   -0.22906506790866438,
+   -0.186224326414858
+  ],
+  "Text+raw": [
+   0.35194592505931216,
+   0.38923650162095025
+  ],
+  "Text+corrected": [
+   0.3212532197641757,
+   0.3568821870831646
+  ],
+  "Text+coupling": [
+   0.2574527008221761,
+   0.2959750723097459
+  ],
+  "Text+both": [
+   0.3981532774383835,
+   0.43611629437827465
+  ]
+ },
+ "ci_vs_raw": {
+  "Text+corrected": [
+   -0.03866837899194634,
+   -0.024869767627940215
+  ],
+  "Text+coupling": [
+   -0.11402348798406167,
+   -0.07300456961561809
+  ],
+  "Text+both": [
+   0.033916305207970746,
+   0.05788880558445556
+  ]
+ },
+ "slices": {
+  "degree_0_2": {
+   "n": 396,
+   "share": 0.198,
+   "metrics": {
+    "MostPop": {
+     "mrr": 0.0013669548137760447,
+     "hr10": 0.0,
+     "ndcg10": 0.0
+    },
+    "Text": {
+     "mrr": 0.34855093296935674,
+     "hr10": 0.5353535353535354,
+     "ndcg10": 0.3844528339641784
+    },
+    "Text+raw": {
+     "mrr": 0.33838453787299455,
+     "hr10": 0.5757575757575758,
+     "ndcg10": 0.38714983667889635
+    },
+    "Text+corrected": {
+     "mrr": 0.35432871068309,
+     "hr10": 0.5757575757575758,
+     "ndcg10": 0.39916378462596436
+    },
+    "Text+coupling": {
+     "mrr": 0.5377027502064959,
+     "hr10": 0.7121212121212122,
+     "ndcg10": 0.5743306768442012
+    },
+    "Text+both": {
+     "mrr": 0.5088433586694228,
+     "hr10": 0.7222222222222222,
+     "ndcg10": 0.5550696549281681
+    }
+   },
+   "ci_vs_text": {
+    "MostPop": [
+     -0.42435109528612885,
+     -0.3442079085305875
+    ],
+    "Text+raw": [
+     -0.02209169988855527,
+     0.028926182790738355
+    ],
+    "Text+corrected": [
+     -0.012894055618290896,
+     0.04416365596576438
+    ],
+    "Text+coupling": [
+     0.14928373469349776,
+     0.23154022725645748
+    ],
+    "Text+both": [
+     0.1272530924423694,
+     0.2122109108747483
+    ]
+   },
+   "ci_vs_raw": {
+    "Text+corrected": [
+     0.006013576484326924,
+     0.01873576979631014
+    ],
+    "Text+coupling": [
+     0.14730293485900026,
+     0.2279209524714577
+    ],
+    "Text+both": [
+     0.1321293035086861,
+     0.2052445505911409
+    ]
+   },
+   "evidence": {
+    "cocitation": 0.12121212121212122,
+    "coupling": 0.4722222222222222,
+    "either": 0.5050505050505051
+   },
+   "worse_than_text": {
+    "Text+raw": 0.25,
+    "Text+corrected": 0.24494949494949494,
+    "Text+coupling": 0.26515151515151514,
+    "Text+both": 0.29797979797979796
+   }
+  },
+  "degree_3_20": {
+   "n": 698,
+   "share": 0.349,
+   "metrics": {
+    "MostPop": {
+     "mrr": 0.004416788802732149,
+     "hr10": 0.0,
+     "ndcg10": 0.0
+    },
+    "Text": {
+     "mrr": 0.31368842573073535,
+     "hr10": 0.5114613180515759,
+     "ndcg10": 0.35209006423698624
+    },
+    "Text+raw": {
+     "mrr": 0.6410863244893987,
+     "hr10": 0.7822349570200573,
+     "ndcg10": 0.6719789114457633
+    },
+    "Text+corrected": {
+     "mrr": 0.6584805022358144,
+     "hr10": 0.7822349570200573,
+     "ndcg10": 0.6849917218671269
+    },
+    "Text+coupling": {
+     "mrr": 0.6064337824494813,
+     "hr10": 0.7550143266475645,
+     "ndcg10": 0.6386146709838952
+    },
+    "Text+both": {
+     "mrr": 0.7117800764408178,
+     "hr10": 0.8481375358166189,
+     "ndcg10": 0.742644475257511
+    }
+   },
+   "ci_vs_text": {
+    "MostPop": [
+     -0.3817569788138946,
+     -0.3253966052774014
+    ],
+    "Text+raw": [
+     0.2870573105781384,
+     0.35152023204160476
+    ],
+    "Text+corrected": [
+     0.29957068067361825,
+     0.36496622929385164
+    ],
+    "Text+coupling": [
+     0.2564265182001258,
+     0.3195533945971165
+    ],
+    "Text+both": [
+     0.35807368444803545,
+     0.42538209495388796
+    ]
+   },
+   "ci_vs_raw": {
+    "Text+corrected": [
+     0.006437793175169672,
+     0.019923626565962985
+    ],
+    "Text+coupling": [
+     -0.06482320117555919,
+     -0.0005495417388520143
+    ],
+    "Text+both": [
+     0.05113561478663751,
+     0.09260036040627413
+    ]
+   },
+   "evidence": {
+    "cocitation": 0.6060171919770774,
+    "coupling": 0.5945558739255015,
+    "either": 0.7621776504297995
+   },
+   "worse_than_text": {
+    "Text+raw": 0.12893982808022922,
+    "Text+corrected": 0.12177650429799428,
+    "Text+coupling": 0.1876790830945559,
+    "Text+both": 0.13896848137535817
+   }
+  },
+  "degree_gt_20": {
+   "n": 906,
+   "share": 0.453,
+   "metrics": {
+    "MostPop": {
+     "mrr": 0.19706739749735241,
+     "hr10": 0.3841059602649007,
+     "ndcg10": 0.22636359264918973
+    },
+    "Text": {
+     "mrr": 0.2171797985250271,
+     "hr10": 0.3631346578366446,
+     "ndcg10": 0.2429638937494893
+    },
+    "Text+raw": {
+     "mrr": 0.8006774850460028,
+     "hr10": 0.8598233995584988,
+     "ndcg10": 0.8136847220933815
+    },
+    "Text+corrected": {
+     "mrr": 0.6911686760556461,
+     "hr10": 0.847682119205298,
+     "ndcg10": 0.7283965221873603
+    },
+    "Text+coupling": {
+     "mrr": 0.5226911359734492,
+     "hr10": 0.6600441501103753,
+     "ndcg10": 0.5514195100568848
+    },
+    "Text+both": {
+     "mrr": 0.7562854715748599,
+     "hr10": 0.8874172185430463,
+     "ndcg10": 0.7875143427115235
+    }
+   },
+   "ci_vs_text": {
+    "MostPop": [
+     -0.050065320969001126,
+     0.01635849123629001
+    ],
+    "Text+raw": [
+     0.5418414347793261,
+     0.5999265912238232
+    ],
+    "Text+corrected": [
+     0.45622083189938,
+     0.5117073759494437
+    ],
+    "Text+coupling": [
+     0.28011677388453715,
+     0.337095782550392
+    ],
+    "Text+both": [
+     0.5174655117995213,
+     0.571843290472345
+    ]
+   },
+   "ci_vs_raw": {
+    "Text+corrected": [
+     -0.09796499421527827,
+     -0.0726139576128042
+    ],
+    "Text+coupling": [
+     -0.2920968647139936,
+     -0.23468620751098826
+    ],
+    "Text+both": [
+     -0.0403752358287507,
+     -0.012301153778479176
+    ]
+   },
+   "evidence": {
+    "cocitation": 0.8101545253863135,
+    "coupling": 0.5673289183222958,
+    "either": 0.8642384105960265
+   },
+   "worse_than_text": {
+    "Text+raw": 0.04966887417218543,
+    "Text+corrected": 0.06622516556291391,
+    "Text+coupling": 0.22958057395143489,
+    "Text+both": 0.09161147902869757
+   }
+  }
+ },
+ "evidence": {
+  "cocitation": 0.6025,
+  "coupling": 0.558,
+  "either": 0.7575
+ },
+ "top10_with_evidence": {
+  "Text+raw": 0.1688,
+  "Text+both": 0.34695
+ },
+ "failures": {
+  "Text+raw": {
+   "worse_share": 0.117,
+   "worse_without_own_evidence": 0.9230769230769231
+  },
+  "Text+both": {
+   "worse_share": 0.149,
+   "worse_without_own_evidence": 0.8791946308724832
+  }
+ },
+ "valid_alpha_curve_both": {
+  "0": 0.289950000393736,
+  "0.05": 0.5310139409767299,
+  "0.1": 0.6439124317702735,
+  "0.2": 0.7063844786618154,
+  "0.4": 0.7207302785512189,
+  "0.6": 0.7207774846041763,
+  "0.8": 0.7202932575939296,
+  "1.0": 0.6630396880855813
+ },
+ "disjoint_test": {
+  "selection": {
+   "total": 86596,
+   "eligible_after_filters": 84596,
+   "excluded_fewer_than_3_references": 0,
+   "excluded_selected_validation_sources": 2000,
+   "selected": 2000
+  },
+  "metrics": {
+   "MostPop": {
+    "mrr": 0.09493820881432818,
+    "hr10": 0.1645,
+    "ndcg10": 0.10372882925374419
+   },
+   "Text": {
+    "mrr": 0.2707669232022365,
+    "hr10": 0.435,
+    "ndcg10": 0.30012269853200896
+   },
+   "Text+raw": {
+    "mrr": 0.6435429524823489,
+    "hr10": 0.748,
+    "ndcg10": 0.6645495377567118
+   },
+   "Text+corrected": {
+    "mrr": 0.6124544915545916,
+    "hr10": 0.745,
+    "ndcg10": 0.640516851102688
+   },
+   "Text+coupling": {
+    "mrr": 0.5570042605730636,
+    "hr10": 0.7,
+    "ndcg10": 0.5867024029337911
+   },
+   "Text+both": {
+    "mrr": 0.6945344617234028,
+    "hr10": 0.822,
+    "ndcg10": 0.7230509073263781
+   }
+  },
+  "ci_vs_text": {
+   "MostPop": [
+    -0.21715336641175376,
+    -0.17623179237657666
+   ],
+   "Text+raw": [
+    0.34487923035282453,
+    0.3833691462017063
+   ],
+   "Text+corrected": [
+    0.32170583611507125,
+    0.3580483099648518
+   ],
+   "Text+coupling": [
+    0.265912398668667,
+    0.304600870341658
+   ],
+   "Text+both": [
+    0.40336026421346827,
+    0.44139451659315837
+   ]
+  },
+  "ci_both_vs_raw": [
+   0.045888350301416844,
+   0.070909777682455
+  ]
+ },
+ "both_hurts_count": 4,
+ "cases": [
+  {
+   "case": "helps, low degree",
+   "split_row": 1825,
+   "source": 2304414,
+   "target": 485693,
+   "seeds": [
+    108942,
+    759438,
+    858839
+   ],
+   "target_degree_strict": 2,
+   "coupling_count": 1,
+   "rank": {
+    "MostPop": 533,
+    "Text": 11,
+    "Text+raw": 2,
+    "Text+corrected": 1,
+    "Text+coupling": 1,
+    "Text+both": 1
+   },
+   "shared_references": {
+    "108942": [
+     2717134
+    ],
+    "759438": [],
+    "858839": []
+   },
+   "papers": {
+    "759438": {
+     "mag": 2015433949,
+     "title": "Ground-based full-sky imaging polarimetry of rapidly changing skies and its use for polarimetric cloud detection",
+     "year": 2002
+    },
+    "108942": {
+     "mag": 2013588112,
+     "title": "Lens array Stokes imaging polarimeter",
+     "year": 2011
+    },
+    "2304414": {
+     "mag": 2925794750,
+     "title": "Review of visualization methods for passive polarization imaging",
+     "year": 2019
+    },
+    "485693": {
+     "mag": 2576708320,
+     "title": "Angle of sky light polarization derived from digital images of the sky under various conditions",
+     "year": 2017
+    },
+    "2717134": {
+     "mag": 2054585717,
+     "title": "Polarization singularities in the clear sky",
+     "year": 2004
+    },
+    "858839": {
+     "mag": 1965378093,
+     "title": "Colorimetric representations for use with polarization-difference imaging of objects in scattering media",
+     "year": 1998
+    }
+   }
+  },
+  {
+   "case": "hurts",
+   "split_row": 6050,
+   "source": 459016,
+   "target": 412298,
+   "seeds": [
+    175046,
+    183445,
+    310774
+   ],
+   "target_degree_strict": 0,
+   "coupling_count": 5,
+   "rank": {
+    "MostPop": 799,
+    "Text": 3,
+    "Text+raw": 12,
+    "Text+corrected": 11,
+    "Text+coupling": 1,
+    "Text+both": 2
+   },
+   "shared_references": {
+    "175046": [],
+    "183445": [
+     1764025,
+     2199377,
+     2224962
+    ],
+    "310774": []
+   },
+   "papers": {
+    "459016": {
+     "mag": 2996062088,
+     "title": "Specific heat, entropy and magnetic properties of high Tc superconductivity within the planar t−t′−J−V model",
+     "year": 2019
+    },
+    "412298": {
+     "mag": 2794601920,
+     "title": "Relevance of inter-site Coulomb repulsion on high-T superconductivity within t−J−V model",
+     "year": 2018
+    },
+    "183445": {
+     "mag": 2038973877,
+     "title": "Ground-State Properties of the Frustrated 2D Quarter-Filled Hubbard Model",
+     "year": 2014
+    },
+    "1764025": {
+     "mag": 2320273999,
+     "title": "On-site and inter-site electron–phonon interaction in 2D Hubbard model",
+     "year": 2012
+    },
+    "2224962": {
+     "mag": 2036377181,
+     "title": "Magnetism and d -wave superconductivity on the half-filled square lattice with frustration",
+     "year": 2008
+    },
+    "175046": {
+     "mag": 1485300768,
+     "title": "Possible highT c superconductivity in the Ba?La?Cu?O system",
+     "year": 1986
+    },
+    "2199377": {
+     "mag": 2321516734,
+     "title": "Pairing correlation functions in the triangular t−J model: d -wave and f -wave superconductivity",
+     "year": 2005
+    },
+    "310774": {
+     "mag": 2500710013,
+     "title": "Doping-dependent charge order correlations in electron-doped cuprates",
+     "year": 2016
+    }
+   }
+  },
+  {
+   "case": "raw beats corrected, high degree",
+   "split_row": 21590,
+   "source": 475321,
+   "target": 1119479,
+   "seeds": [
+    136117,
+    367566,
+    446147
+   ],
+   "target_degree_strict": 34,
+   "coupling_count": 0,
+   "rank": {
+    "MostPop": 54,
+    "Text": 778,
+    "Text+raw": 2,
+    "Text+corrected": 41,
+    "Text+coupling": 778,
+    "Text+both": 4
+   },
+   "shared_references": {
+    "136117": [],
+    "367566": [],
+    "446147": []
+   },
+   "papers": {
+    "136117": {
+     "mag": 2139498068,
+     "title": "Lattice energy-momentum tensor from the Yang-Mills gradient flow--inclusion of fermion fields",
+     "year": 2014
+    },
+    "475321": {
+     "mag": 2945777443,
+     "title": "Renormalon-free definition of the gluon condensate within the large-$\\beta_0$ approximation",
+     "year": 2019
+    },
+    "446147": {
+     "mag": 2199107710,
+     "title": "Naive nonabelianization and resummation of fermion bubble chains",
+     "year": 1995
+    },
+    "367566": {
+     "mag": 2114997124,
+     "title": "Perturbative analysis of the gradient flow in non-abelian gauge theories",
+     "year": 2011
+    },
+    "1119479": {
+     "mag": 1991266583,
+     "title": "Problems of the strategy of regions",
+     "year": 1999
+    }
+   }
+  },
+  {
+   "case": "teammate row 6053",
+   "split_row": 6053,
+   "source": 1209699,
+   "target": 1009081,
+   "seeds": [
+    801547,
+    1235956,
+    2267437
+   ],
+   "target_degree_strict": 1,
+   "coupling_count": 3,
+   "rank": {
+    "MostPop": 643,
+    "Text": 165,
+    "Text+raw": 165,
+    "Text+corrected": 165,
+    "Text+coupling": 1,
+    "Text+both": 1
+   },
+   "shared_references": {
+    "801547": [],
+    "1235956": [],
+    "2267437": [
+     524660,
+     1464333,
+     2187449
+    ]
+   },
+   "papers": {
+    "801547": {
+     "mag": 2787303338,
+     "title": "Hierarchical Bayesian calibration of tidal orbit decay rates among hot Jupiters",
+     "year": 2018
+    },
+    "1464333": {
+     "mag": 2059365121,
+     "title": "The Planet‐Metallicity Correlation",
+     "year": 2005
+    },
+    "2267437": {
+     "mag": 2774695731,
+     "title": "The California-Kepler Survey. IV. Metal-rich Stars Host a Greater Diversity of Planets",
+     "year": 2018
+    },
+    "1009081": {
+     "mag": 2787876915,
+     "title": "Chaotic Excitation and Tidal Damping in the GJ 876 System",
+     "year": 2018
+    },
+    "2187449": {
+     "mag": 2187265142,
+     "title": "IN SITU FORMATION AND DYNAMICAL EVOLUTION OF HOT JUPITER SYSTEMS",
+     "year": 2016
+    },
+    "1209699": {
+     "mag": 2796832653,
+     "title": "Ultra-short-period Planets from Secular Chaos",
+     "year": 2019
+    },
+    "1235956": {
+     "mag": 2788518763,
+     "title": "About 30% of Sun-like Stars Have Kepler-like Planetary Systems: A Study of Their Intrinsic Architecture",
+     "year": 2018
+    },
+    "524660": {
+     "mag": 2140611633,
+     "title": "Formation of the Giant Planets by Concurrent Accretion of Solids and Gas",
+     "year": 1996
+    }
+   }
+  },
+  {
+   "case": "combined hurts",
+   "split_row": 17463,
+   "source": 379259,
+   "target": 1770027,
+   "seeds": [
+    122327,
+    134140,
+    221677
+   ],
+   "target_degree_strict": 233,
+   "coupling_count": 0,
+   "rank": {
+    "MostPop": 3,
+    "Text": 1,
+    "Text+raw": 2,
+    "Text+corrected": 2,
+    "Text+coupling": 11,
+    "Text+both": 12
+   },
+   "shared_references": {
+    "122327": [],
+    "134140": [],
+    "221677": []
+   },
+   "papers": {
+    "1770027": {
+     "mag": 2093798873,
+     "title": "Motion of the footpoints of heliospheric magnetic field lines at the Sun: Implications for recurrent energetic particle events at high heliographic latitudes",
+     "year": 1996
+    },
+    "122327": {
+     "mag": 2785379947,
+     "title": "Solar wind stream interaction regions throughout the heliosphere",
+     "year": 2018
+    },
+    "221677": {
+     "mag": 2567564655,
+     "title": "THE 2015 DECAY OF THE BLACK HOLE X-RAY BINARY V404 CYGNI: ROBUST DISK-JET COUPLING AND A SHARP TRANSITION INTO QUIESCENCE",
+     "year": 2017
+    },
+    "379259": {
+     "mag": 2987445905
+    },
+    "134140": {
+     "mag": 1988497458,
+     "title": "A comment on the detection of closed magnetic structures in the solar wind",
+     "year": 1974
+    }
+   }
+  }
+ ]
+}

@@ -68,9 +68,14 @@ Run after `ogb_experiment.py` has built the caches under `data/ogb/`:
 .venv/bin/python strict/03_strict_analysis.py # slices, disjoint test, coverage, cases
 .venv/bin/python strict/04_path_by_slice.py   # co-citation path share by citation count
 .venv/bin/python strict/05_failures.py        # where co-citation ranks lower than text
+.venv/bin/python strict/06_path_gate.py       # path-gated fusion (worse than linear, not used)
+.venv/bin/python strict/07_coupling.py        # bibliographic coupling, alpha on validation
+.venv/bin/python strict/08_final.py           # all methods in one run: tables, slices, cases
+.venv/bin/python strict/09_outdeg_check.py    # sanity check: reference count alone does not explain coupling
 ```
 
-Outputs are in `results/strict/`. `03_strict_analysis.py` calls OpenAlex only after
+Co-citation and bibliographic coupling are both computed from the strict graph; the report's final method averages
+them and fuses the result with text. Outputs are in `results/strict/`. `03_strict_analysis.py` calls OpenAlex only after
 ranking, to show paper titles in the case study.
 
 ## Earlier OpenAlex pilot
