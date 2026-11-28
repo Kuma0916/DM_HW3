@@ -1,0 +1,13 @@
+data/ogb
+results/*.log
+results/*.md
+__pycache__/
+.hackmd-token
+.venv/
+paper/
+HACKMD.md
+publish_hackmd.py
+make_slides.py
+*.pdf
+*.pptx
+HW3_G12.zip

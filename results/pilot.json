@@ -1,0 +1,2409 @@
+{
+  "run_date": "2026-11-27",
+  "source": "OpenAlex API",
+  "topic": "T10203",
+  "sample_sizes": {
+    "2021": 250,
+    "2022": 250,
+    "2023": 200,
+    "2024": 200
+  },
+  "candidate_pool": 4956,
+  "questions": {
+    "validation": 143,
+    "test": 135
+  },
+  "excluded": {
+    "validation": {
+      "fewer_than_four_eligible_references": 57
+    },
+    "test": {
+      "fewer_than_four_eligible_references": 65
+    }
+  },
+  "alpha_validation": {
+    "0": {
+      "n": 143,
+      "HR@10": 0.4825174825174825,
+      "NDCG@10": 0.29426927205448195,
+      "MRR@10": 0.23591131091131093
+    },
+    "0.1": {
+      "n": 143,
+      "HR@10": 0.5594405594405595,
+      "NDCG@10": 0.37282690351753234,
+      "MRR@10": 0.3155733155733156
+    },
+    "0.25": {
+      "n": 143,
+      "HR@10": 0.5454545454545454,
+      "NDCG@10": 0.3580025303969024,
+      "MRR@10": 0.30019147519147515
+    },
+    "0.5": {
+      "n": 143,
+      "HR@10": 0.5034965034965035,
+      "NDCG@10": 0.33561043992686346,
+      "MRR@10": 0.28337773337773337
+    },
+    "0.75": {
+      "n": 143,
+      "HR@10": 0.5034965034965035,
+      "NDCG@10": 0.333867622616544,
+      "MRR@10": 0.2812798312798313
+    },
+    "1.0": {
+      "n": 143,
+      "HR@10": 0.43356643356643354,
+      "NDCG@10": 0.30301002581799763,
+      "MRR@10": 0.26196303696303697
+    }
+  },
+  "chosen_alpha": 0.1,
+  "test": {
+    "MostPop": {
+      "n": 135,
+      "HR@10": 0.37037037037037035,
+      "NDCG@10": 0.21370728941591016,
+      "MRR@10": 0.1660817166372722
+    },
+    "Text TF-IDF": {
+      "n": 135,
+      "HR@10": 0.5777777777777777,
+      "NDCG@10": 0.3424139995366955,
+      "MRR@10": 0.2691593180482069
+    },
+    "Text + co-citation": {
+      "n": 135,
+      "HR@10": 0.6518518518518519,
+      "NDCG@10": 0.4590868863823028,
+      "MRR@10": 0.3975161669606114
+    }
+  },
+  "test_tail": {
+    "long_tail_le2_train_citations": {
+      "MostPop": {
+        "n": 42,
+        "HR@10": 0.0,
+        "NDCG@10": 0.0,
+        "MRR@10": 0.0
+      },
+      "Text TF-IDF": {
+        "n": 42,
+        "HR@10": 0.5476190476190477,
+        "NDCG@10": 0.3887010574182944,
+        "MRR@10": 0.3377551020408163
+      },
+      "Text + co-citation": {
+        "n": 42,
+        "HR@10": 0.5952380952380952,
+        "NDCG@10": 0.3916825449359571,
+        "MRR@10": 0.3274092970521542
+      }
+    }
+  },
+  "ndcg_gain_95ci_vs_text": [
+    0.07000333699289987,
+    0.1610562959988803
+  ],
+  "co_citation_pair_count": 354868,
+  "candidate_abstract_rate": 0.7239709443099274,
+  "runtime_seconds": 2.01,
+  "cases": [
+    {
+      "paper": "Real-Time Movie Recommendation: Integrating Persona-Based User Modeling with NMF and Deep Neural Networks",
+      "paper_id": "https://openalex.org/W4391224322",
+      "target": "Facial Expression Analysis under Partial Occlusion: A Survey",
+      "target_id": "https://openalex.org/W2788728386",
+      "seeds": [
+        "Deep Neural Networks for YouTube Recommendations",
+        "Some methods for classification and analysis of multivariate observations",
+        "Learning the parts of objects by non-negative matrix factorization"
+      ],
+      "train_citations": 19,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 91,
+        "Text + co-citation": 23
+      }
+    },
+    {
+      "paper": "Robust social recommendation based on contrastive learning and dual-stage graph neural network",
+      "paper_id": "https://openalex.org/W4393289857",
+      "target": "A Neural Influence Diffusion Model for Social Recommendation",
+      "target_id": "https://openalex.org/W2963146368",
+      "seeds": [
+        "A Deep Graph Neural Network-Based Mechanism for Social Recommendations",
+        "Dual Graph Attention Networks for Deep Latent Representation of Multifaceted Social Effects in Recommender Systems",
+        "Self-supervised Graph Learning for Recommendation"
+      ],
+      "train_citations": 11,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Multi-modal recommender system for predicting project manager performance within a competency-based framework",
+      "paper_id": "https://openalex.org/W4396762941",
+      "target": "Latent dirichlet allocation",
+      "target_id": "https://openalex.org/W1880262756",
+      "seeds": [
+        "Adaptive learning path recommender approach using auxiliary learning objects",
+        "MoodleREC: A recommendation system for creating courses using the moodle e-learning platform",
+        "Learning the parts of objects by non-negative matrix factorization"
+      ],
+      "train_citations": 19,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 59,
+        "Text + co-citation": 60
+      }
+    },
+    {
+      "paper": "Heterogeneous Information Crossing on Graphs for Session-Based Recommender Systems",
+      "paper_id": "https://openalex.org/W4311316643",
+      "target": "Incorporating Dwell Time in Session-Based Recommendations with Recurrent Neural Networks.",
+      "target_id": "https://openalex.org/W2756899312",
+      "seeds": [
+        "A Survey on Session-based Recommender Systems",
+        "STAMP: Short-Term Attention/Memory Priority Model for Session-based Recommendation",
+        "Self-Attentive Sequential Recommendation"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 53,
+        "Text TF-IDF": 17,
+        "Text + co-citation": 10
+      }
+    },
+    {
+      "paper": "Enabling Health Information Recommendation Using Crowdsourced Refinement in Web-Based Health Information Applications: User-Centered Design Approach and EndoZone Informatics Case Study",
+      "paper_id": "https://openalex.org/W4393361498",
+      "target": "Health Recommender Systems: Concepts, Requirements, Technical Basics and Challenges",
+      "target_id": "https://openalex.org/W2042203976",
+      "seeds": [
+        "A user-centric evaluation framework for recommender systems",
+        "Recommender Systems for Health Informatics: State-of-the-Art and Future Perspectives",
+        "Recommender systems in the healthcare domain: state-of-the-art and research issues"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 67,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Social recommendation system based on heterogeneous graph attention networks",
+      "paper_id": "https://openalex.org/W4405405384",
+      "target": "Dual Graph Attention Networks for Deep Latent Representation of Multifaceted Social Effects in Recommender Systems",
+      "target_id": "https://openalex.org/W2914050157",
+      "seeds": [
+        "Item-based top- N recommendation algorithms",
+        "Content-Aware Hierarchical Point-of-Interest Embedding Model for Successive POI Recommendation",
+        "DiffNet++: A Neural Influence and Interest Diffusion Network for Social Recommendation"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 8,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 4
+      }
+    },
+    {
+      "paper": "Personalised Multi-modal Interactive Recommendation with Hierarchical State Representations",
+      "paper_id": "https://openalex.org/W4392377928",
+      "target": "Vision-Language Recommendation via Attribute Augmented Multimodal Reinforcement Learning",
+      "target_id": "https://openalex.org/W2982120135",
+      "seeds": [
+        "Glove: Global Vectors for Word Representation",
+        "Session-based Recommendations with Recurrent Neural Networks",
+        "Deep Residual Learning for Image Recognition"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 73,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 6
+      }
+    },
+    {
+      "paper": "BUILDING KNOWLEDGE GRAPHS SUITABLE FOR KNOWLEDGE RECOMMENDATION: EXPERIENCE FROM SHIPBUILDING INDUSTRY",
+      "paper_id": "https://openalex.org/W4400729491",
+      "target": "A Survey on Knowledge Graph-Based Recommender Systems",
+      "target_id": "https://openalex.org/W3091993229",
+      "seeds": [
+        "Learning Intents behind Interactions with Knowledge Graph for Recommendation",
+        "RippleNet: Propagating User Preferences on the Knowledge Graph for Recommender Systems",
+        "Multi-Task Feature Learning for Knowledge Graph Enhanced Recommendation"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 9,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Towards user-specific multimodal recommendation via cross-modal attention-enhanced graph convolution network",
+      "paper_id": "https://openalex.org/W4404489344",
+      "target": "Neural Graph Collaborative Filtering",
+      "target_id": "https://openalex.org/W2945827670",
+      "seeds": [
+        "Self-Supervised Multi-Channel Hypergraph Convolutional Network for Social Recommendation",
+        "Attentive Collaborative Filtering: Multimedia Recommendation with Item- and Component-Level Attention",
+        "Global Context Enhanced Graph Neural Networks for Session-based Recommendation"
+      ],
+      "train_citations": 49,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 6,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Predicting Group Choices from Group Profiles",
+      "paper_id": "https://openalex.org/W4390695788",
+      "target": "In pursuit of satisfaction and the prevention of embarrassment: affective state in group recommender systems",
+      "target_id": "https://openalex.org/W2080413222",
+      "seeds": [
+        "Eliciting the users' unknown preferences",
+        "Tourist roles",
+        "More than the sum of its members: challenges for group recommender systems"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 90,
+        "Text TF-IDF": 21,
+        "Text + co-citation": 4
+      }
+    },
+    {
+      "paper": "Diff-DGMN: A Diffusion-Based Dual Graph Multiattention Network for POI Recommendation",
+      "paper_id": "https://openalex.org/W4402157441",
+      "target": "BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer",
+      "target_id": "https://openalex.org/W2984100107",
+      "seeds": [
+        "Revisiting User Mobility and Social Relationships in LBSNs: A Hypergraph Embedding Approach",
+        "Personalized Long- and Short-term Preference Learning for Next POI Recommendation",
+        "Variational Autoencoders for Collaborative Filtering"
+      ],
+      "train_citations": 11,
+      "ranks": {
+        "MostPop": 7,
+        "Text TF-IDF": 18,
+        "Text + co-citation": 37
+      }
+    },
+    {
+      "paper": "Enhancing E-Commerce Recommendation Systems with Multiple Item Purchase Data: A Bidirectional Encoder Representations from Transformers-Based Approach",
+      "paper_id": "https://openalex.org/W4401701063",
+      "target": "BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer",
+      "target_id": "https://openalex.org/W2984100107",
+      "seeds": [
+        "Factorizing personalized Markov chains for next-basket recommendation",
+        "Collaborative Memory Network for Recommendation Systems",
+        "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction"
+      ],
+      "train_citations": 11,
+      "ranks": {
+        "MostPop": 10,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Fusion of Personalized Implicit Relations for Social Recommendation",
+      "paper_id": "https://openalex.org/W4391991795",
+      "target": "Collaborative User Network Embedding for Social Recommender Systems",
+      "target_id": "https://openalex.org/W2621465063",
+      "seeds": [
+        "Friendship and mobility: user movement in location-based social networks",
+        "Deep Modeling of Social Relations for Recommendation",
+        "Item Silk Road: Recommending Items from Information Domains to Social Users"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 45,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "CRS-Que: A User-centric Evaluation Framework for Conversational Recommender Systems",
+      "paper_id": "https://openalex.org/W4388210288",
+      "target": "Evaluating collaborative filtering recommender systems",
+      "target_id": "https://openalex.org/W1971040550",
+      "seeds": [
+        "Evaluating the effectiveness of explanations for recommender systems: Methodological issues and empirical studies on the impact of personalization",
+        "Explaining the user experience of recommender systems",
+        "A Model of Social Explanations for a Conversational Movie Recommendation System"
+      ],
+      "train_citations": 33,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "MVC-HGAT: multi-view contrastive hypergraph attention network for session-based recommendation",
+      "paper_id": "https://openalex.org/W4404724773",
+      "target": "Session-Based Recommendation with Graph Neural Networks",
+      "target_id": "https://openalex.org/W2899457523",
+      "seeds": [
+        "Star Graph Neural Networks for Session-based Recommendation",
+        "Self-Supervised Multi-Channel Hypergraph Convolutional Network for Social Recommendation",
+        "Session-based Recommendation with Hypergraph Attention Networks"
+      ],
+      "train_citations": 24,
+      "ranks": {
+        "MostPop": 4,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "A recommender system for human operators in industrial automation",
+      "paper_id": "https://openalex.org/W4393104671",
+      "target": "A Survey of Recommendation System: Research Challenges",
+      "target_id": "https://openalex.org/W2189280035",
+      "seeds": [
+        "A Survey of Collaborative Filtering Techniques",
+        "The Netflix Recommender System: Algorithms, Business Value, and Innovation",
+        "GroupLens: an open architecture for collaborative filtering of netnews"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 27,
+        "Text TF-IDF": 9,
+        "Text + co-citation": 11
+      }
+    },
+    {
+      "paper": "A graph neural network with topic relation heterogeneous multi-level cross-item information for session-based recommendation",
+      "paper_id": "https://openalex.org/W4392977261",
+      "target": "Factorizing personalized Markov chains for next-basket recommendation",
+      "target_id": "https://openalex.org/W2171279286",
+      "seeds": [
+        "Playlist prediction via metric embedding",
+        "A Survey on Session-based Recommender Systems",
+        "Session-Based Recommendation with Graph Neural Networks"
+      ],
+      "train_citations": 24,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 54,
+        "Text + co-citation": 5
+      }
+    },
+    {
+      "paper": "Time-Aware Multibehavior Contrastive Learning for Social Recommendation",
+      "paper_id": "https://openalex.org/W4390730712",
+      "target": "KGAT: Knowledge Graph Attention Network for Recommendation",
+      "target_id": "https://openalex.org/W2945623882",
+      "seeds": [
+        "Graph Neural Networks for Social Recommendation",
+        "DiffNet++: A Neural Influence and Interest Diffusion Network for Social Recommendation",
+        "Neural Graph Collaborative Filtering"
+      ],
+      "train_citations": 22,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 8,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "GCN-MF: A graph convolutional network based on matrix factorization for recommendation",
+      "paper_id": "https://openalex.org/W4394578932",
+      "target": "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation",
+      "target_id": "https://openalex.org/W3045200674",
+      "seeds": [
+        "Deeper Insights Into Graph Convolutional Networks for Semi-Supervised Learning",
+        "A Comprehensive Survey on Graph Neural Networks",
+        "Neural Graph Collaborative Filtering"
+      ],
+      "train_citations": 35,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Rest-Rec: Restaurant Recommender System Based on Model Based Collaborative Filtering Approach",
+      "paper_id": "https://openalex.org/W7217902648",
+      "target": "Learning and Revising User Profiles: The Identification of Interesting Web Sites",
+      "target_id": "https://openalex.org/W2147654806",
+      "seeds": [
+        "Scalable collaborative filtering using cluster-based smoothing",
+        "Movie Recommender system using the user's psychological profile",
+        "Fab: content-based, collaborative recommendation"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 43,
+        "Text TF-IDF": 87,
+        "Text + co-citation": 87
+      }
+    },
+    {
+      "paper": "A Novel Approach to Movie Recommendation Using Weighted Collaborative Filtering with Activity and Rating Variability Analysis",
+      "paper_id": "https://openalex.org/W4405079603",
+      "target": "Item-based collaborative filtering recommendation algorithms",
+      "target_id": "https://openalex.org/W2042281163",
+      "seeds": [
+        "Hybrid Recommender Systems: Survey and Experiments",
+        "Matrix Factorization Techniques for Recommender Systems",
+        "Context‐Aware Recommender Systems"
+      ],
+      "train_citations": 72,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 6,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Metadata and Review-Based Hybrid Apparel Recommendation System Using Cascaded Large Language Models",
+      "paper_id": "https://openalex.org/W4402570255",
+      "target": "Distributed Representations of Sentences and Documents",
+      "target_id": "https://openalex.org/W2131744502",
+      "seeds": [
+        "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        "Hybrid recommendation system combined content-based filtering and collaborative prediction using artificial neural network",
+        "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+      ],
+      "train_citations": 7,
+      "ranks": {
+        "MostPop": 14,
+        "Text TF-IDF": 39,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Movie Recommendation System Based on Collaborative Filtering Network",
+      "paper_id": "https://openalex.org/W4404682885",
+      "target": "Item-based collaborative filtering recommendation algorithms",
+      "target_id": "https://openalex.org/W2042281163",
+      "seeds": [
+        "User-Based Collaborative-Filtering Recommendation Algorithms on Hadoop",
+        "The MovieLens Datasets: History and Context",
+        "Use of Deep Learning in Modern Recommendation System: A Summary of Recent Works"
+      ],
+      "train_citations": 72,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Heterogeneous graph neural network with hierarchical attention for group-aware paper recommendation in scientific social networks",
+      "paper_id": "https://openalex.org/W4404212317",
+      "target": "Uncovering the overlapping community structure of complex networks in nature and society",
+      "target_id": "https://openalex.org/W2164928285",
+      "seeds": [
+        "Academic Paper Recommendation Based on Heterogeneous Graph",
+        "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+        "BiNE: Bipartite Network Embedding"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 61,
+        "Text TF-IDF": 51,
+        "Text + co-citation": 63
+      }
+    },
+    {
+      "paper": "CMC-MMR: multi-modal recommendation model with cross-modal correction",
+      "paper_id": "https://openalex.org/W4391969430",
+      "target": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "target_id": "https://openalex.org/W2970641574",
+      "seeds": [
+        "Graph neural networks: A review of methods and applications",
+        "Simple and Deep Graph Convolutional Networks",
+        "Matrix Factorization Techniques for Recommender Systems"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 60,
+        "Text TF-IDF": 83,
+        "Text + co-citation": 62
+      }
+    },
+    {
+      "paper": "Exploring the Efficiency of Hybrid Recommender Systems Implemented with TensorFlow Framework",
+      "paper_id": "https://openalex.org/W4403850957",
+      "target": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+      "target_id": "https://openalex.org/W2146502635",
+      "seeds": [
+        "Collaborative Filtering Recommender Systems",
+        "Recommender systems in e-commerce",
+        "Wide & Deep Learning for Recommender Systems"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 44,
+        "Text TF-IDF": 77,
+        "Text + co-citation": 79
+      }
+    },
+    {
+      "paper": "Session context data integration to address the cold start problem in e-commerce recommender systems",
+      "paper_id": "https://openalex.org/W4402644627",
+      "target": "Social network data to alleviate cold-start in recommender system: A systematic review",
+      "target_id": "https://openalex.org/W2792159272",
+      "seeds": [
+        "New technique to alleviate the cold start problem in recommender systems using information from social media and random decision forests",
+        "Recommendation system techniques and related issues: a survey",
+        "A hybrid recommendation system based on profile expansion technique to alleviate cold start problem"
+      ],
+      "train_citations": 5,
+      "ranks": {
+        "MostPop": 18,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Research on Intelligent Recommendation Algorithm Based on Deep Learning",
+      "paper_id": "https://openalex.org/W4407775082",
+      "target": "VBPR: Visual Bayesian Personalized Ranking from Implicit Feedback",
+      "target_id": "https://openalex.org/W2963655167",
+      "seeds": [
+        "Factorization Machines with libFM",
+        "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+        "Neural Collaborative Filtering"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 10,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Deep ensembled multi-criteria recommendation system for enhancing and personalizing the user experience on e-commerce platforms",
+      "paper_id": "https://openalex.org/W4402244712",
+      "target": "New Recommendation Techniques for Multicriteria Rating Systems",
+      "target_id": "https://openalex.org/W2084127140",
+      "seeds": [
+        "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification",
+        "Deep Learning Based Recommender System: A Survey and New Perspectives",
+        "Mitigating Data Sparsity Using Similarity Reinforcement-Enhanced Collaborative Filtering"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 93,
+        "Text TF-IDF": 43,
+        "Text + co-citation": 61
+      }
+    },
+    {
+      "paper": "An AI-Based Classification and Recommendation System for Digital Libraries",
+      "paper_id": "https://openalex.org/W4399717293",
+      "target": "Recommendation systems: Principles, methods and evaluation",
+      "target_id": "https://openalex.org/W1139185857",
+      "seeds": [
+        "Movie recommender system with metaheuristic artificial bee",
+        "Learning path recommendation based on modified variable length genetic algorithm",
+        "A learning path recommendation model based on a multidimensional knowledge graph framework for e-learning"
+      ],
+      "train_citations": 19,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 4
+      }
+    },
+    {
+      "paper": "A Hypergraph-Enhanced Session Recommendation Model Based on Multi-Relationship Awareness and Self-Supervised Learning",
+      "paper_id": "https://openalex.org/W4400428582",
+      "target": "Rethinking the Item Order in Session-based Recommendation with Graph Neural Networks",
+      "target_id": "https://openalex.org/W2986515219",
+      "seeds": [
+        "Item-based collaborative filtering recommendation algorithms",
+        "Matrix Factorization Techniques for Recommender Systems",
+        "Neural Attentive Session-based Recommendation"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 55,
+        "Text TF-IDF": 3,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Leveraging user’s preference and social circle for personalized recommendation via matrix factorization with sub-linear convergence rate",
+      "paper_id": "https://openalex.org/W4403639773",
+      "target": "Exploring Users' Internal Influence from Reviews for Social Recommendation",
+      "target_id": "https://openalex.org/W2916582722",
+      "seeds": [
+        "Personalized location recommendation by fusing sentimental and spatial context",
+        "Matrix Factorization Techniques for Recommender Systems",
+        "MAMO: Memory-Augmented Meta-Optimization for Cold-start Recommendation"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 30,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "A unified framework for personalized learning pathway recommendation in e-learning contexts",
+      "paper_id": "https://openalex.org/W4404142531",
+      "target": "Adaptive learning path recommender approach using auxiliary learning objects",
+      "target_id": "https://openalex.org/W2991846997",
+      "seeds": [
+        "Learning path recommendation based on modified variable length genetic algorithm",
+        "Personalized learning full-path recommendation model based on LSTM neural networks",
+        "Learning Path Recommendation System for Programming Education Based on Neural Networks"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 73,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Design and Development of Data-Driven Product Recommender Model for E-Commerce using Behavioral Analytics",
+      "paper_id": "https://openalex.org/W7217058586",
+      "target": "Recommendation Systems: Algorithms, Challenges, Metrics, and Business Opportunities",
+      "target_id": "https://openalex.org/W3097103183",
+      "seeds": [
+        "Hybrid Recommender Systems: Survey and Experiments",
+        "Collaborative Filtering for Implicit Feedback Datasets",
+        "Recommendation system development for fashion retail e-commerce"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 74,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 7
+      }
+    },
+    {
+      "paper": "TourPIE: Empowering tourists with multi-criteria event-driven personalized travel sequences",
+      "paper_id": "https://openalex.org/W4404555039",
+      "target": "Recommending Tours and Places-of-Interest based on User Interests from Geo-tagged Photos",
+      "target_id": "https://openalex.org/W2069380856",
+      "seeds": [
+        "Personalized itinerary recommendation: Deep and collaborative learning with textual information",
+        "Customized tour recommendations in urban areas",
+        "Travel Recommendation Using Geo-tagged Photos in Social Media for Tourist"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 92,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "AutoSR: Automatic Sequential Recommendation System Design",
+      "paper_id": "https://openalex.org/W4396877892",
+      "target": "Make It a Chorus: Knowledge- and Time-aware Item Modeling for Sequential Recommendation",
+      "target_id": "https://openalex.org/W3044893918",
+      "seeds": [
+        "Graph Attention Networks",
+        "Fusing Similarity Models with Markov Chains for Sparse Sequential Recommendation",
+        "Hierarchical Gating Networks for Sequential Recommendation"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 59,
+        "Text TF-IDF": 24,
+        "Text + co-citation": 22
+      }
+    },
+    {
+      "paper": "Opportunity structures for user acceptance of news recommender systems (NRS): A multi-country survey study of relationships between individual-level factors and evaluations of NRS",
+      "paper_id": "https://openalex.org/W4401052168",
+      "target": "Do not blame it on the algorithm: an empirical assessment of multiple recommender systems and their impact on content diversity",
+      "target_id": "https://openalex.org/W2790980374",
+      "seeds": [
+        "Appreciating News Algorithms: Examining Audiences’ Perceptions to Different News Selection Mechanisms",
+        "Bias in algorithmic filtering and personalization",
+        "My Friends, Editors, Algorithms, and I: Examining audience attitudes to news selection"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 40,
+        "Text TF-IDF": 3,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Dual-Side Adversarial Learning Based Fair Recommendation for Sensitive Attribute Filtering",
+      "paper_id": "https://openalex.org/W4391947651",
+      "target": "Conditional Generative Adversarial Nets",
+      "target_id": "https://openalex.org/W2125389028",
+      "seeds": [
+        "Matrix Factorization Techniques for Recommender Systems",
+        "Wide & Deep Learning for Recommender Systems",
+        "MeLU: Meta-Learned User Preference Estimator for Cold-Start Recommendation"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 95,
+        "Text TF-IDF": 27,
+        "Text + co-citation": 48
+      }
+    },
+    {
+      "paper": "Scholarly recommendation system for NIH funded grants based on biomedical word embedding models",
+      "paper_id": "https://openalex.org/W4401437221",
+      "target": "Distributed Representations of Words and Phrases and their Compositionality",
+      "target_id": "https://openalex.org/W2153579005",
+      "seeds": [
+        "Mining of Massive Datasets",
+        "eTBLAST: a web server to identify expert reviewers, appropriate journals and similar publications",
+        "Enriching Word Vectors with Subword Information"
+      ],
+      "train_citations": 19,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Diffusion social augmentation for social recommendation",
+      "paper_id": "https://openalex.org/W4404687618",
+      "target": "Neural Graph Collaborative Filtering",
+      "target_id": "https://openalex.org/W2945827670",
+      "seeds": [
+        "Social Recommendation with Optimal Limited Attention",
+        "KGAT: Knowledge Graph Attention Network for Recommendation",
+        "Birds of a Feather: Homophily in Social Networks"
+      ],
+      "train_citations": 49,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 25,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Recommendation System Based on Perceptron and Graph Convolution Network",
+      "paper_id": "https://openalex.org/W4398150406",
+      "target": "Collaborative filtering with graph information: consistency and scalable methods",
+      "target_id": "https://openalex.org/W2186878252",
+      "seeds": [
+        "Understanding the difficulty of training deep feedforward neural networks",
+        "Neural Collaborative Filtering",
+        "Variational Autoencoders for Collaborative Filtering"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 60,
+        "Text TF-IDF": 54,
+        "Text + co-citation": 52
+      }
+    },
+    {
+      "paper": "Scientific paper recommender system using deep learning and link prediction in citation network",
+      "paper_id": "https://openalex.org/W4400698163",
+      "target": "Fast and accurate link prediction in social networking systems",
+      "target_id": "https://openalex.org/W2166639727",
+      "seeds": [
+        "Academic paper recommender system using multilevel simultaneous citation networks",
+        "Collaborative Deep Learning for Recommender Systems",
+        "A Recommendation System Based on Hierarchical Clustering of an Article-Level Citation Network"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 100,
+        "Text TF-IDF": 19,
+        "Text + co-citation": 33
+      }
+    },
+    {
+      "paper": "Modeling multi-factor user preferences based on Transformer for next point of interest recommendation",
+      "paper_id": "https://openalex.org/W4401056489",
+      "target": "What to Do Next: Modeling User Behaviors by Time-LSTM",
+      "target_id": "https://openalex.org/W2739805805",
+      "seeds": [
+        "Semi-Supervised Classification with Graph Convolutional Networks",
+        "Gated Graph Sequence Neural Networks",
+        "Where to Go Next: Modeling Long- and Short-Term User Preferences for Point-of-Interest Recommendation"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 45,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 6
+      }
+    },
+    {
+      "paper": "Uncertainty-aware graph neural network for semi-supervised diversified recommendation",
+      "paper_id": "https://openalex.org/W4394891674",
+      "target": "Ups and Downs: Modeling the Visual Evolution of Fashion Trends with One-Class Collaborative Filtering",
+      "target_id": "https://openalex.org/W4297971002",
+      "seeds": [
+        "Improving recommendation lists through topic diversification",
+        "Neural Graph Collaborative Filtering",
+        "Auralist: introducing serendipity into music recommendation"
+      ],
+      "train_citations": 16,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 40,
+        "Text + co-citation": 7
+      }
+    },
+    {
+      "paper": "PRKG: Pre-Training Representation and Knowledge-Graph-Enhanced Web Service Recommendation for Mashup Creation",
+      "paper_id": "https://openalex.org/W4390691924",
+      "target": "Meta-Graph Based Recommendation Fusion over Heterogeneous Information Networks",
+      "target_id": "https://openalex.org/W2743159750",
+      "seeds": [
+        "Factorization Machines",
+        "Personalized entity recommendation: a heterogeneous information network approach",
+        "Recommender systems survey"
+      ],
+      "train_citations": 5,
+      "ranks": {
+        "MostPop": 16,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 13
+      }
+    },
+    {
+      "paper": "Dynamic User Tourism Interest Modeling through Domain Information Integration: A Hierarchical Approach",
+      "paper_id": "https://openalex.org/W4401075958",
+      "target": "Multicriteria User Modeling in Recommender Systems",
+      "target_id": "https://openalex.org/W2052384471",
+      "seeds": [
+        "New Recommendation Techniques for Multicriteria Rating Systems",
+        "Accuracy improvements for multi-criteria recommender systems",
+        "A multi-criteria collaborative filtering recommender system for the tourism domain using Expectation Maximization (EM) and PCA–ANFIS"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 39,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Neural Reasoning Machine for Recommendation",
+      "paper_id": "https://openalex.org/W4396218997",
+      "target": "Fast context-aware recommendations with factorization machines",
+      "target_id": "https://openalex.org/W2002834872",
+      "seeds": [
+        "Factorization Machines with libFM",
+        "Joint Representation Learning for Top-N Recommendation with Heterogeneous Information Sources",
+        "CFM: Convolutional Factorization Machines for Context-Aware Recommendation"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 32,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "An overview of knowledge graph-based recommendation systems",
+      "paper_id": "https://openalex.org/W4400368309",
+      "target": "Graph embedding techniques, applications, and performance: A survey",
+      "target_id": "https://openalex.org/W2612872092",
+      "seeds": [
+        "Explainable Recommendation: A Survey and New Perspectives",
+        "A survey on solving cold start problem in recommender systems",
+        "Learning Heterogeneous Knowledge Base Embeddings for Explainable Recommendation"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 30,
+        "Text TF-IDF": 24,
+        "Text + co-citation": 32
+      }
+    },
+    {
+      "paper": "Heterogeneous Graph Neural Network for Fashion Outfit Compatibility Prediction",
+      "paper_id": "https://openalex.org/W4416335626",
+      "target": "Modeling Relational Data with Graph Convolutional Networks",
+      "target_id": "https://openalex.org/W2604314403",
+      "seeds": [
+        "Deep Residual Learning for Image Recognition",
+        "Semi-Supervised Classification with Graph Convolutional Networks",
+        "Fast Graph Representation Learning with PyTorch Geometric"
+      ],
+      "train_citations": 6,
+      "ranks": {
+        "MostPop": 20,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "An investigation of the exposure effect of recommender systems in hospitality",
+      "paper_id": "https://openalex.org/W4391589684",
+      "target": "Empirical Analysis of Predictive Algorithms for Collaborative Filtering",
+      "target_id": "https://openalex.org/W2110325612",
+      "seeds": [
+        "An introduction to ROC analysis",
+        "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+        "The Netflix Recommender System: Algorithms, Business Value, and Innovation"
+      ],
+      "train_citations": 9,
+      "ranks": {
+        "MostPop": 7,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Transfer learning in cross-domain sequential recommendation",
+      "paper_id": "https://openalex.org/W4394673710",
+      "target": "Session-based Recommendations with Recurrent Neural Networks",
+      "target_id": "https://openalex.org/W2262817822",
+      "seeds": [
+        "Translation-based Recommendation",
+        "Fusing Similarity Models with Markov Chains for Sparse Sequential Recommendation",
+        "Recurrent Neural Networks with Top-k Gains for Session-based Recommendations"
+      ],
+      "train_citations": 27,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "VisCARS: Knowledge Graph-Based Context-Aware Recommender System for Time-Series Data Visualization and Monitoring Dashboards",
+      "paper_id": "https://openalex.org/W4399602188",
+      "target": "Progress in context-aware recommender systems — An overview",
+      "target_id": "https://openalex.org/W2911488506",
+      "seeds": [
+        "Matrix factorization and neighbor based algorithms for the netflix prize problem",
+        "Translating Embeddings for Modeling Multi-relational Data",
+        "Efficient Estimation of Word Representations in Vector Space"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 71,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 20
+      }
+    },
+    {
+      "paper": "Sports recommender systems: overview and research directions",
+      "paper_id": "https://openalex.org/W4398321101",
+      "target": "Constraint-based recommender systems: technologies and research issues",
+      "target_id": "https://openalex.org/W2032717442",
+      "seeds": [
+        "The MovieLens Datasets: History and Context",
+        "An overview of recommender systems in the internet of things",
+        "Content-Based Recommendation Systems"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 57,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 8
+      }
+    },
+    {
+      "paper": "Improving Diversity with Multi-Loss Adversarial Training in Personalized News Recommendation",
+      "paper_id": "https://openalex.org/W4401615779",
+      "target": "Adam: A Method for Stochastic Optimization",
+      "target_id": "https://openalex.org/W2964121744",
+      "seeds": [
+        "DKN: Deep Knowledge-Aware Network for News Recommendation",
+        "NPA: Neural News Recommendation with Personalized Attention",
+        "News recommender system: a review of recent progress, challenges, and opportunities"
+      ],
+      "train_citations": 17,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 71,
+        "Text + co-citation": 72
+      }
+    },
+    {
+      "paper": "Examining the merits of feature-specific similarity functions in the news domain using human judgments",
+      "paper_id": "https://openalex.org/W4401397799",
+      "target": "Recommender Systems: An Introduction",
+      "target_id": "https://openalex.org/W1412447802",
+      "seeds": [
+        "Combining Content-Based and Collaborative Filters in an Online Newspaper",
+        "Google news personalization: scalable online collaborative filtering",
+        "User Modeling for Adaptive News Access"
+      ],
+      "train_citations": 13,
+      "ranks": {
+        "MostPop": 5,
+        "Text TF-IDF": 24,
+        "Text + co-citation": 32
+      }
+    },
+    {
+      "paper": "A social image recommendation system based on deep reinforcement learning",
+      "paper_id": "https://openalex.org/W4393929524",
+      "target": "Recommender systems survey",
+      "target_id": "https://openalex.org/W2025605741",
+      "seeds": [
+        "Attention Is All You Need",
+        "Deep Reinforcement Learning based Recommendation with Explicit User-Item Interactions Modeling",
+        "Personalized Social Image Recommendation Method Based on User-Image-Tag Model"
+      ],
+      "train_citations": 31,
+      "ranks": {
+        "MostPop": 3,
+        "Text TF-IDF": 31,
+        "Text + co-citation": 27
+      }
+    },
+    {
+      "paper": "Improved negative sampling method in collaborative filtering recommendation based on Generative adversarial network",
+      "paper_id": "https://openalex.org/W4399258247",
+      "target": "Trust‐aware generative adversarial network with recurrent neural network for recommender systems",
+      "target_id": "https://openalex.org/W3097302750",
+      "seeds": [
+        "An Improved Sampler for Bayesian Personalized Ranking by Leveraging View Data",
+        "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+        "SLIM: Sparse Linear Methods for Top-N Recommender Systems"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 37,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Core Technologies in Recommender Systems: Investigating and Analyzing Standard Implementations",
+      "paper_id": "https://openalex.org/W4399767763",
+      "target": "Wide & Deep Learning for Recommender Systems",
+      "target_id": "https://openalex.org/W2475334473",
+      "seeds": [
+        "Adaptive multi-attribute diversity for recommender systems",
+        "Joint Deep Modeling of Users and Items Using Reviews for Recommendation",
+        "Reinforcement Learning to Optimize Long-term User Engagement in Recommender Systems"
+      ],
+      "train_citations": 35,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 53,
+        "Text + co-citation": 16
+      }
+    },
+    {
+      "paper": "Hybrid knowledge-infused collaborative filtering for enhanced movie clustering and recommendation",
+      "paper_id": "https://openalex.org/W4393097646",
+      "target": "A new similarity measure for collaborative filtering based recommender systems",
+      "target_id": "https://openalex.org/W2975456086",
+      "seeds": [
+        "Joint Deep Modeling of Users and Items Using Reviews for Recommendation",
+        "The MovieLens Datasets: History and Context",
+        "Recommendation systems: Principles, methods and evaluation"
+      ],
+      "train_citations": 5,
+      "ranks": {
+        "MostPop": 22,
+        "Text TF-IDF": 10,
+        "Text + co-citation": 14
+      }
+    },
+    {
+      "paper": "ClusterPoison: Poisoning Attacks on Recommender Systems with Limited Fake Users",
+      "paper_id": "https://openalex.org/W4394585913",
+      "target": "Contrastive Learning for Sequential Recommendation",
+      "target_id": "https://openalex.org/W3133849783",
+      "seeds": [
+        "Data Poisoning Attacks on Factorization-Based Collaborative Filtering",
+        "S3-Rec: Self-Supervised Learning for Sequential Recommendation with Mutual Information Maximization",
+        "SeqGAN: Sequence Generative Adversarial Nets with Policy Gradient"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 100,
+        "Text TF-IDF": 37,
+        "Text + co-citation": 11
+      }
+    },
+    {
+      "paper": "Collaboration or Competition: An Infomax-Based Period-Aware Transformer for Ticket-Grabbing Prediction",
+      "paper_id": "https://openalex.org/W4402299914",
+      "target": "Deep Residual Learning for Image Recognition",
+      "target_id": "https://openalex.org/W2194775991",
+      "seeds": [
+        "Inductive Representation Learning on Large Graphs",
+        "Layer Normalization",
+        "Long Short-Term Memory"
+      ],
+      "train_citations": 11,
+      "ranks": {
+        "MostPop": 7,
+        "Text TF-IDF": 14,
+        "Text + co-citation": 4
+      }
+    },
+    {
+      "paper": "Residual connections improve click-through rate and conversion rate prediction performance",
+      "paper_id": "https://openalex.org/W4405125664",
+      "target": "Fi-GNN: Modeling Feature Interactions via Graph Neural Networks for CTR Prediction",
+      "target_id": "https://openalex.org/W2979450518",
+      "seeds": [
+        "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+        "AutoInt: Automatic Feature Interaction Learning via Self-Attentive Neural Networks",
+        "Deep Residual Learning for Image Recognition"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 30,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Billion-scale pre-trained knowledge graph model for conversational chatbot",
+      "paper_id": "https://openalex.org/W4401870891",
+      "target": "Graph Attention Networks",
+      "target_id": "https://openalex.org/W2766453196",
+      "seeds": [
+        "Embedding Entities and Relations for Learning and Inference in Knowledge Bases",
+        "Knowledge Graph Embedding via Dynamic Mapping Matrix",
+        "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction"
+      ],
+      "train_citations": 15,
+      "ranks": {
+        "MostPop": 3,
+        "Text TF-IDF": 7,
+        "Text + co-citation": 6
+      }
+    },
+    {
+      "paper": "Regionalization-Based Collaborative Filtering: Harnessing Geographical Information in Recommenders",
+      "paper_id": "https://openalex.org/W4394569804",
+      "target": "Learning geographical preferences for point-of-interest recommendation",
+      "target_id": "https://openalex.org/W2009779426",
+      "seeds": [
+        "Ensemble contextual bandits for personalized recommendation",
+        "Exploiting geographical influence for collaborative point-of-interest recommendation",
+        "GeoMF: joint geographical modeling and matrix factorization for point-of-interest recommendation"
+      ],
+      "train_citations": 5,
+      "ranks": {
+        "MostPop": 24,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Improving Conversational Recommendation System Through Personalized Preference Modeling and Knowledge Graph",
+      "paper_id": "https://openalex.org/W4400228834",
+      "target": "Modeling Relational Data with Graph Convolutional Networks",
+      "target_id": "https://openalex.org/W2604314403",
+      "seeds": [
+        "Improving Conversational Recommender Systems via Knowledge Graph based Semantic Fusion",
+        "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "Towards Conversational Search and Recommendation: System Ask, User Respond"
+      ],
+      "train_citations": 6,
+      "ranks": {
+        "MostPop": 14,
+        "Text TF-IDF": 31,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "MOVIE RECOMMENDATION SYSTEM USING HYBRID FILTERING WITH WORD2VEC AND RESTRICTED BOLTZMANN MACHINES",
+      "paper_id": "https://openalex.org/W4395481132",
+      "target": "Recommendation systems: Principles, methods and evaluation",
+      "target_id": "https://openalex.org/W1139185857",
+      "seeds": [
+        "Use of Deep Learning in Modern Recommendation System: A Summary of Recent Works",
+        "A non-IID Framework for Collaborative Filtering with Restricted Boltzmann Machines",
+        "Content-Based Recommendation Systems"
+      ],
+      "train_citations": 19,
+      "ranks": {
+        "MostPop": 4,
+        "Text TF-IDF": 23,
+        "Text + co-citation": 15
+      }
+    },
+    {
+      "paper": "Evaluation and improvement of personalized recommendation system in low-carbon network marketing",
+      "paper_id": "https://openalex.org/W4405355305",
+      "target": "User based Collaborative Filtering using fuzzy C-means",
+      "target_id": "https://openalex.org/W2386126672",
+      "seeds": [
+        "A content-based recommendation algorithm for learning resources",
+        "College Library Personalized Recommendation System Based on Hybrid Recommendation Algorithm",
+        "Deep Item-based Collaborative Filtering for Top-N Recommendation"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 60,
+        "Text TF-IDF": 15,
+        "Text + co-citation": 21
+      }
+    },
+    {
+      "paper": "LSAB: User Behavioral Pattern Modeling in Sequential Recommendation by Learning Self-Attention Bias",
+      "paper_id": "https://openalex.org/W4388734012",
+      "target": "Self-Attentive Sequential Recommendation",
+      "target_id": "https://openalex.org/W2963367478",
+      "seeds": [
+        "Recurrent Recommender Networks",
+        "What to Do Next: Modeling User Behaviors by Time-LSTM",
+        "Graph Contextualized Self-Attention Network for Session-based Recommendation"
+      ],
+      "train_citations": 20,
+      "ranks": {
+        "MostPop": 3,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Hybrid Recommender System based on Singular value decomposition using content features",
+      "paper_id": "https://openalex.org/W4399438085",
+      "target": "Location-aware music recommendation using auto-tagging and hybrid matching",
+      "target_id": "https://openalex.org/W2049090231",
+      "seeds": [
+        "News Recommendations from Social Media Opinion Leaders: Effects on Media Trust and Information Seeking",
+        "Accuracy improvements for multi-criteria recommender systems",
+        "Matrix Factorization Model in Collaborative Filtering Algorithms: A Survey"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 86,
+        "Text TF-IDF": 24,
+        "Text + co-citation": 4
+      }
+    },
+    {
+      "paper": "Toward joint utilization of absolute and relative bandit feedback for conversational recommendation",
+      "paper_id": "https://openalex.org/W4391281229",
+      "target": "Towards Deep Conversational Recommendations",
+      "target_id": "https://openalex.org/W2891389695",
+      "seeds": [
+        "Probabilistic Matrix Factorization",
+        "Conversational Recommender System",
+        "Improving Conversational Recommender Systems via Knowledge Graph based Semantic Fusion"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 64,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "MOREM: An evolutionary multitasking optimization algorithm for multi-objective recommendations",
+      "paper_id": "https://openalex.org/W4399622465",
+      "target": "Personalized Recommendation Based on Evolutionary Multi-Objective Optimization [Research Frontier]",
+      "target_id": "https://openalex.org/W2080858591",
+      "seeds": [
+        "A Survey on Recommendation System",
+        "Being accurate is not enough: how accuracy metrics have hurt recommender systems",
+        "A novel multi-objective evolutionary algorithm for recommendation systems"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 56,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "MD-GCCF: Multi-view deep graph contrastive learning for collaborative filtering",
+      "paper_id": "https://openalex.org/W4395468397",
+      "target": "Fi-GNN: Modeling Feature Interactions via Graph Neural Networks for CTR Prediction",
+      "target_id": "https://openalex.org/W2979450518",
+      "seeds": [
+        "Neighbor Interaction Aware Graph Convolution Networks for Recommendation",
+        "Collaborative Memory Network for Recommendation Systems",
+        "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 30,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 9
+      }
+    },
+    {
+      "paper": "A Novel Music Recommendation System Using Filtering Techniques",
+      "paper_id": "https://openalex.org/W4406783802",
+      "target": "An industrial-strength content-based music recommendation system",
+      "target_id": "https://openalex.org/W2007858228",
+      "seeds": [
+        "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+        "T-RECSYS: A Novel Music Recommendation System Using Deep Learning",
+        "Enhancing collaborative filtering systems with personality information"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 86,
+        "Text TF-IDF": 19,
+        "Text + co-citation": 20
+      }
+    },
+    {
+      "paper": "Trend Analysis with Interpretability and Cold-Start Problems for Recommender Systems",
+      "paper_id": "https://openalex.org/W4401390294",
+      "target": "Recommender systems survey",
+      "target_id": "https://openalex.org/W2025605741",
+      "seeds": [
+        "Relational learning via collective matrix factorization",
+        "ALGORITHMS FOR NON-NEGATIVE MATRIX FACTORIZATION",
+        "Matrix Factorization Techniques for Recommender Systems"
+      ],
+      "train_citations": 31,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Recency-based spatio-temporal similarity exploration for POI recommendation in location-based social networks",
+      "paper_id": "https://openalex.org/W4395073188",
+      "target": "Long Short-Term Memory",
+      "target_id": "https://openalex.org/W2064675550",
+      "seeds": [
+        "A deep reinforcement learning based long-term recommender system",
+        "GeoMF: joint geographical modeling and matrix factorization for point-of-interest recommendation",
+        "Rank-GeoFM: A Ranking based Geographical Factorization Method for Point of Interest Recommendation"
+      ],
+      "train_citations": 15,
+      "ranks": {
+        "MostPop": 4,
+        "Text TF-IDF": 88,
+        "Text + co-citation": 33
+      }
+    },
+    {
+      "paper": "Enhancing knowledge-aware recommendation with a cross-view contrastive learning",
+      "paper_id": "https://openalex.org/W4404883935",
+      "target": "Advances in neural information processing systems 7",
+      "target_id": "https://openalex.org/W1981276685",
+      "seeds": [
+        "Heterogeneous Information Network Embedding for Recommendation",
+        "Multi-Task Feature Learning for Knowledge Graph Enhanced Recommendation",
+        "Knowledge Graph Embedding: A Survey of Approaches and Applications"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 59,
+        "Text TF-IDF": 44,
+        "Text + co-citation": 48
+      }
+    },
+    {
+      "paper": "ІНФОРМАЦІЙНА ТЕХНОЛОГІЯ НАДАННЯ РЕКОМЕНДАЦІЙ ПРОФІЛІВ ЗА СПІЛЬНИМИ ІНТЕРЕСАМИ ДЛЯ СОЦІАЛЬНОЇ МЕРЕЖІ",
+      "paper_id": "https://openalex.org/W4401185754",
+      "target": "An Efficient Adaptive Attention Neural Network for Social Recommendation",
+      "target_id": "https://openalex.org/W3014691252",
+      "seeds": [
+        "A model of a trust-based recommendation system on a social network",
+        "Recommendation systems: Principles, methods and evaluation",
+        "A graph-based friend recommendation system using Genetic Algorithm"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 73,
+        "Text TF-IDF": 3,
+        "Text + co-citation": 5
+      }
+    },
+    {
+      "paper": "Explainable exercise recommendation with knowledge graph",
+      "paper_id": "https://openalex.org/W4405040463",
+      "target": "Recurrent knowledge graph embedding for effective recommendation",
+      "target_id": "https://openalex.org/W2893775232",
+      "seeds": [
+        "Learning Entity and Relation Embeddings for Knowledge Graph Completion",
+        "Adam: A Method for Stochastic Optimization",
+        "Evaluating Recommendation Systems"
+      ],
+      "train_citations": 9,
+      "ranks": {
+        "MostPop": 6,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Recommender Systems in E-Commerce: Personalizing Product Discovery With Data Science",
+      "paper_id": "https://openalex.org/W4404940947",
+      "target": "Content-based filtering for recommendation systems using multiattribute networks",
+      "target_id": "https://openalex.org/W2744211163",
+      "seeds": [
+        "Recommender systems",
+        "Interactive collaborative filtering",
+        "Alternating least squares for personalized ranking"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 66,
+        "Text TF-IDF": 20,
+        "Text + co-citation": 6
+      }
+    },
+    {
+      "paper": "Cross-domain recommendation via adaptive bi-directional transfer graph neural networks",
+      "paper_id": "https://openalex.org/W4402967471",
+      "target": "A Survey on Knowledge Graph-Based Recommender Systems",
+      "target_id": "https://openalex.org/W3091993229",
+      "seeds": [
+        "Cross-Domain Recommendation: An Embedding and Mapping Approach",
+        "DTCDR: A Framework for Dual-Target Cross-Domain Recommendation",
+        "Graph Convolutional Neural Networks for Web-Scale Recommender Systems"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 14,
+        "Text TF-IDF": 8,
+        "Text + co-citation": 20
+      }
+    },
+    {
+      "paper": "News recommendation model based on encoder graph neural network and bat optimization in online social multimedia art education",
+      "paper_id": "https://openalex.org/W4396893218",
+      "target": "A Survey on Recommendation System",
+      "target_id": "https://openalex.org/W2588664674",
+      "seeds": [
+        "HARSAM: A Hybrid Model for Recommendation Supported by Self-Attention Mechanism",
+        "Wide & Deep Learning for Recommender Systems",
+        "Personalized recommendation system based on knowledge embedding and historical behavior"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 43,
+        "Text TF-IDF": 43,
+        "Text + co-citation": 54
+      }
+    },
+    {
+      "paper": "Unsupervised contaminated user profile identification against shilling attack in recommender system",
+      "paper_id": "https://openalex.org/W4394771554",
+      "target": "Shilling attack based on item popularity and rated item correlation against collaborative filtering",
+      "target_id": "https://openalex.org/W2885475474",
+      "seeds": [
+        "Shilling attacks against collaborative recommender systems: a review",
+        "Classification features for attack detection in collaborative recommender systems",
+        "Robustness analysis of multi-criteria collaborative filtering algorithms against shilling attacks"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 56,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Designing a recommender system to promote self-regulated learning in online contexts: A design-based study",
+      "paper_id": "https://openalex.org/W4400832693",
+      "target": "A Framework for Facilitating Self-Regulation in Responsive Open Learning Environments",
+      "target_id": "https://openalex.org/W193002590",
+      "seeds": [
+        "Attaining Self-Regulation",
+        "Self-regulated learning strategies & academic achievement in online higher education learning environments: A systematic review",
+        "Becoming a Self-Regulated Learner: An Overview"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 79,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Intention-Centric Learning via Dual Attention for Sequential Recommendation",
+      "paper_id": "https://openalex.org/W4390494325",
+      "target": "BERT4Rec: Sequential Recommendation with Bidirectional Encoder Representations from Transformer",
+      "target_id": "https://openalex.org/W2984100107",
+      "seeds": [
+        "Item-based collaborative filtering recommendation algorithms",
+        "Factorizing personalized Markov chains for next-basket recommendation",
+        "Session-Based Recommendation with Graph Neural Networks"
+      ],
+      "train_citations": 11,
+      "ranks": {
+        "MostPop": 7,
+        "Text TF-IDF": 3,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "An In-Depth Evaluation of Recommendation Systems: Methods, Challenges, and Solutions",
+      "paper_id": "https://openalex.org/W4402203755",
+      "target": "Letizia: an agent that assists web browsing",
+      "target_id": "https://openalex.org/W2162077280",
+      "seeds": [
+        "Fuzzy-genetic approach to recommender systems based on a novel hybrid user model",
+        "Improving recommendation lists through topic diversification",
+        "Item-based collaborative filtering recommendation algorithms"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 99,
+        "Text TF-IDF": 89,
+        "Text + co-citation": 74
+      }
+    },
+    {
+      "paper": "A Sampling-Based Method for Detecting Data Poisoning Attacks in Recommendation Systems",
+      "paper_id": "https://openalex.org/W4390817882",
+      "target": "Embedding-based News Recommendation for Millions of Users",
+      "target_id": "https://openalex.org/W2742272831",
+      "seeds": [
+        "Toward trustworthy recommender systems: An analysis of attack models and algorithm robustness",
+        "Improved Neighborhood-based Collaborative Filtering",
+        "Poisoning Attacks to Graph-Based Recommender Systems"
+      ],
+      "train_citations": 5,
+      "ranks": {
+        "MostPop": 21,
+        "Text TF-IDF": 15,
+        "Text + co-citation": 28
+      }
+    },
+    {
+      "paper": "Data Collaborative Contrastive Recommendation model with self-adaptive noise",
+      "paper_id": "https://openalex.org/W4401046863",
+      "target": "Recommendations with Negative Feedback via Pairwise Deep Reinforcement Learning",
+      "target_id": "https://openalex.org/W2788295351",
+      "seeds": [
+        "Momentum Contrast for Unsupervised Visual Representation Learning",
+        "Contrastive Learning for Sequential Recommendation",
+        "Self-supervised Learning for Large-scale Item Recommendations"
+      ],
+      "train_citations": 7,
+      "ranks": {
+        "MostPop": 12,
+        "Text TF-IDF": 12,
+        "Text + co-citation": 16
+      }
+    },
+    {
+      "paper": "A hybrid similarity model for mitigating the cold-start problem of collaborative filtering in sparse data",
+      "paper_id": "https://openalex.org/W4392976243",
+      "target": "Weighted Similarity Schemes for High Scalability in User-Based Collaborative Filtering",
+      "target_id": "https://openalex.org/W2081816803",
+      "seeds": [
+        "A Framework for Collaborative, Content-Based and Demographic Filtering",
+        "A collaborative filtering approach to mitigate the new user cold start problem",
+        "Collaborative Filtering Recommender Systems"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 89,
+        "Text TF-IDF": 3,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Distributional Fairness-aware Recommendation",
+      "paper_id": "https://openalex.org/W4392910965",
+      "target": "Neural Collaborative Filtering",
+      "target_id": "https://openalex.org/W2605350416",
+      "seeds": [
+        "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation",
+        "Generative adversarial networks",
+        "Birds of a Feather: Homophily in Social Networks"
+      ],
+      "train_citations": 93,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 19,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Enhancing personalized exercise recommendation with student and exercise portraits",
+      "paper_id": "https://openalex.org/W4399392219",
+      "target": "Exploring Multi-Objective Exercise Recommendations in Online Education Systems",
+      "target_id": "https://openalex.org/W2987183241",
+      "seeds": [
+        "Review of personalized recommendation techniques for learners in e-learning systems",
+        "Learning path personalization and recommendation methods: A survey of the state-of-the-art",
+        "Exercise recommendation based on knowledge concept prediction"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 67,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Non-Stationary Transformer Architecture: A Versatile Framework for Recommendation Systems",
+      "paper_id": "https://openalex.org/W4399055263",
+      "target": "Neural Factorization Machines for Sparse Predictive Analytics",
+      "target_id": "https://openalex.org/W2963323306",
+      "seeds": [
+        "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction",
+        "Attentional Factorization Machines: Learning the Weight of Feature Interactions via Attention Networks",
+        "DEAR: Deep Reinforcement Learning for Online Advertising Impression in Recommender Systems"
+      ],
+      "train_citations": 25,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Graph Convolutional Recommendation System Based on Bilateral Attention Mechanism",
+      "paper_id": "https://openalex.org/W4400658557",
+      "target": "Neural Graph Collaborative Filtering",
+      "target_id": "https://openalex.org/W2945827670",
+      "seeds": [
+        "Item-based collaborative filtering recommendation algorithms",
+        "Interest-aware Message-Passing GCN for Recommendation",
+        "Semi-Supervised Classification with Graph Convolutional Networks"
+      ],
+      "train_citations": 49,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 10,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "IDC-CDR: Cross-domain Recommendation based on Intent Disentanglement and Contrast Learning",
+      "paper_id": "https://openalex.org/W4401994540",
+      "target": "Content-Collaborative Disentanglement Representation Learning for Enhanced Recommendation",
+      "target_id": "https://openalex.org/W3088315053",
+      "seeds": [
+        "Cross-Domain Recommendation via Preference Propagation GraphNet",
+        "DisenHAN: Disentangled Heterogeneous Graph Attention Network for Recommendation",
+        "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 75,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Exploring Cross-Site User Modeling without Cross-Site User Identity Linkage: A Case Study of Content Preference Prediction",
+      "paper_id": "https://openalex.org/W4403028803",
+      "target": "ATRank: An Attention-Based User Behavior Modeling Framework for Recommendation",
+      "target_id": "https://openalex.org/W2963981376",
+      "seeds": [
+        "Latent dirichlet allocation",
+        "Privacy Preserving User-Based Recommender System",
+        "Cross-system user modeling and personalization on the Social Web"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 9,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Movie Recommendation System Based on Word Embedding",
+      "paper_id": "https://openalex.org/W4404249768",
+      "target": "The MovieLens Datasets: History and Context",
+      "target_id": "https://openalex.org/W2219888463",
+      "seeds": [
+        "Neural Collaborative Filtering",
+        "Glove: Global Vectors for Word Representation",
+        "Wide & Deep Learning for Recommender Systems"
+      ],
+      "train_citations": 35,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 32,
+        "Text + co-citation": 10
+      }
+    },
+    {
+      "paper": "Background Music Recommendation on Short Video Sharing Platforms",
+      "paper_id": "https://openalex.org/W4391402588",
+      "target": "ImageNet classification with deep convolutional neural networks",
+      "target_id": "https://openalex.org/W2163605009",
+      "seeds": [
+        "Facial Expression Analysis under Partial Occlusion: A Survey",
+        "Sequence-based context-aware music recommendation",
+        "Long Short-Term Memory"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 42,
+        "Text TF-IDF": 80,
+        "Text + co-citation": 85
+      }
+    },
+    {
+      "paper": "Graph neural networks-based preference learning method for object ranking",
+      "paper_id": "https://openalex.org/W4391252065",
+      "target": "Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs",
+      "target_id": "https://openalex.org/W2558460151",
+      "seeds": [
+        "Learning to rank: from pairwise approach to listwise approach",
+        "Inductive Representation Learning on Large Graphs",
+        "Learning to rank using gradient descent"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 65,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 4
+      }
+    },
+    {
+      "paper": "Geography-aware Heterogeneous Graph Contrastive Learning for Travel Recommendation",
+      "paper_id": "https://openalex.org/W4391103910",
+      "target": "Neural Attentive Travel package Recommendation via exploiting long-term and short-term behaviors",
+      "target_id": "https://openalex.org/W3094560411",
+      "seeds": [
+        "Second workshop on information heterogeneity and fusion in recommender systems (HetRec2011)",
+        "Graph Contextualized Self-Attention Network for Session-based Recommendation",
+        "Travel Recommendation via Fusing Multi-Auxiliary Information into Matrix Factorization"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 73,
+        "Text TF-IDF": 7,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "High-order complementary cloud application programming interface recommendation with logical reasoning for incremental development",
+      "paper_id": "https://openalex.org/W4404875228",
+      "target": "QoS Prediction for Service Recommendation with Deep Feature Learning in Edge Computing Environment",
+      "target_id": "https://openalex.org/W2930749509",
+      "seeds": [
+        "Location-Aware Deep Collaborative Filtering for Service Recommendation",
+        "Cumulated gain-based evaluation of IR techniques",
+        "QoS-aware service recommendation based on relational topic model and factorization machines for IoT Mashup applications"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 72,
+        "Text TF-IDF": 3,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Deep Session Heterogeneity-Aware Network for Click Through Rate Prediction",
+      "paper_id": "https://openalex.org/W4400228922",
+      "target": "Self-Attentive Sequential Recommendation",
+      "target_id": "https://openalex.org/W2963367478",
+      "seeds": [
+        "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction",
+        "Deep Learning over Multi-field Categorical Data",
+        "AutoInt: Automatic Feature Interaction Learning via Self-Attentive Neural Networks"
+      ],
+      "train_citations": 20,
+      "ranks": {
+        "MostPop": 4,
+        "Text TF-IDF": 23,
+        "Text + co-citation": 11
+      }
+    },
+    {
+      "paper": "A Lightweight Knowledge Distillation and Feature Compression Model for User Click-Through Rates Prediction in Edge Computing Scenarios",
+      "paper_id": "https://openalex.org/W4403534166",
+      "target": "Fi-GNN: Modeling Feature Interactions via Graph Neural Networks for CTR Prediction",
+      "target_id": "https://openalex.org/W2979450518",
+      "seeds": [
+        "Graph Attention Networks",
+        "DeepFM: A Factorization-Machine based Neural Network for CTR Prediction",
+        "Distilling the Knowledge in a Neural Network"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 33,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Cross-view hypergraph contrastive learning for attribute-aware recommendation",
+      "paper_id": "https://openalex.org/W4392672358",
+      "target": "Graph Convolutional Matrix Completion",
+      "target_id": "https://openalex.org/W2624407581",
+      "seeds": [
+        "Music recommendation by unified hypergraph: combining social media information and music content",
+        "Self-Supervised Multi-Channel Hypergraph Convolutional Network for Social Recommendation",
+        "Self-Supervised Graph Co-Training for Session-based Recommendation"
+      ],
+      "train_citations": 20,
+      "ranks": {
+        "MostPop": 5,
+        "Text TF-IDF": 7,
+        "Text + co-citation": 7
+      }
+    },
+    {
+      "paper": "A Multigranularity Learning Path Recommendation Framework Based on Knowledge Graph and Improved Ant Colony Optimization Algorithm for E-Learning",
+      "paper_id": "https://openalex.org/W4404238568",
+      "target": "A Hybrid E-Learning Recommendation Approach Based on Learners’ Influence Propagation",
+      "target_id": "https://openalex.org/W2914866826",
+      "seeds": [
+        "E-Learning personalization based on hybrid recommendation strategy and learning style identification",
+        "A fully personalization strategy of E-learning scenarios",
+        "Learning path recommendation based on modified variable length genetic algorithm"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 56,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Simple Debiased Contrastive Learning for Sequential Recommendation",
+      "paper_id": "https://openalex.org/W4400879809",
+      "target": "Fusing Similarity Models with Markov Chains for Sparse Sequential Recommendation",
+      "target_id": "https://openalex.org/W2964296635",
+      "seeds": [
+        "Session-based Recommendations with Recurrent Neural Networks",
+        "Personalized Top-N Sequential Recommendation via Convolutional Sequence Embedding",
+        "Personalizing Session-based Recommendations with Hierarchical Recurrent Neural Networks"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 18,
+        "Text TF-IDF": 11,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Cross-domain Recommendation via Dual Adversarial Adaptation",
+      "paper_id": "https://openalex.org/W4388601341",
+      "target": "Modeling Task Relationships in Multi-task Learning with Multi-gate Mixture-of-Experts",
+      "target_id": "https://openalex.org/W2809290718",
+      "seeds": [
+        "Cross-Domain Recommendation via Deep Domain Adaptation",
+        "Conditional Generative Adversarial Nets",
+        "Deep & Cross Network for Ad Click Predictions"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 65,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 14
+      }
+    },
+    {
+      "paper": "Debiasing the Conversion Rate Prediction Model in the Presence of Delayed Implicit Feedback",
+      "paper_id": "https://openalex.org/W4402817483",
+      "target": "Collaborative Filtering for Implicit Feedback Datasets",
+      "target_id": "https://openalex.org/W2101409192",
+      "seeds": [
+        "DEAR: Deep Reinforcement Learning for Online Advertising Impression in Recommender Systems",
+        "Collaborative prediction and ranking with non-random missing data",
+        "Asymmetric Tri-training for Debiasing Missing-Not-At-Random Explicit Feedback"
+      ],
+      "train_citations": 36,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 5
+      }
+    },
+    {
+      "paper": "Service Recommendation Based on Multi-Level View Contrastive Learning",
+      "paper_id": "https://openalex.org/W4404915387",
+      "target": "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+      "target_id": "https://openalex.org/W2140310134",
+      "seeds": [
+        "Knowledge Graph Convolutional Networks for Recommender Systems",
+        "A Simple Framework for Contrastive Learning of Visual Representations",
+        "Heterogeneous Graph Attention Network"
+      ],
+      "train_citations": 45,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 30,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "A Joint Learning Recommendation Model for E-Commerce Platforms Integrating Long-Term and Short-Term Interests",
+      "paper_id": "https://openalex.org/W4393034205",
+      "target": "Long and Short-Term Recommendations with Recurrent Neural Networks",
+      "target_id": "https://openalex.org/W2726499916",
+      "seeds": [
+        "Session-based Recommendations with Recurrent Neural Networks",
+        "STAMP: Short-Term Attention/Memory Priority Model for Session-based Recommendation",
+        "The MovieLens Datasets: History and Context"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 47,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Multi-Hop Multi-View Memory Transformer for Session-Based Recommendation",
+      "paper_id": "https://openalex.org/W4396726959",
+      "target": "A Survey on Knowledge Graph-Based Recommender Systems",
+      "target_id": "https://openalex.org/W3091993229",
+      "seeds": [
+        "STAMP: Short-Term Attention/Memory Priority Model for Session-based Recommendation",
+        "Item-based collaborative filtering recommendation algorithms",
+        "Handling Information Loss of Graph Neural Networks for Session-based Recommendation"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 14,
+        "Text TF-IDF": 13,
+        "Text + co-citation": 27
+      }
+    },
+    {
+      "paper": "Emerging Trends in Real-time Recommendation Systems: A Deep Dive into Multi-behavior Streaming Processing and Recommendation for E-commerce Platforms",
+      "paper_id": "https://openalex.org/W4403555818",
+      "target": "Graph Meta Network for Multi-Behavior Recommendation",
+      "target_id": "https://openalex.org/W3177890934",
+      "seeds": [
+        "Multi-behavior Recommendation with Graph Convolutional Networks",
+        "Multiplex Behavioral Relation Learning for Recommendation via Memory Augmented Transformer Network",
+        "Knowledge-Enhanced Hierarchical Graph Transformer Network for Multi-Behavior Recommendation"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 76,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "AMT-CDR: A Deep Adversarial Multi-Channel Transfer Network for Cross-Domain Recommendation",
+      "paper_id": "https://openalex.org/W4391277893",
+      "target": "Translating Embeddings for Modeling Multi-relational Data",
+      "target_id": "https://openalex.org/W2127795553",
+      "seeds": [
+        "The MovieLens Datasets: History and Context",
+        "Cross-Domain Recommendation via Deep Domain Adaptation",
+        "CATN: Cross-Domain Recommendation for Cold-Start Users via Aspect Transfer Network"
+      ],
+      "train_citations": 10,
+      "ranks": {
+        "MostPop": 7,
+        "Text TF-IDF": 49,
+        "Text + co-citation": 62
+      }
+    },
+    {
+      "paper": "Which recommendation system do you trust the most? Exploring the impact of perceived anthropomorphism on recommendation system trust, choice confidence, and information disclosure",
+      "paper_id": "https://openalex.org/W4391145630",
+      "target": "E-Commerce Product Recommendation Agents: Use, Characteristics, and Impact1",
+      "target_id": "https://openalex.org/W1511558225",
+      "seeds": [
+        "Design guidelines for effective recommender system interfaces based on a usability criteria conceptual model: results from a college student population",
+        "Predictors of user perceptions of web recommender systems: How the basis for generating experience and search product recommendations affects user responses",
+        "Explaining Recommendations: Design and Evaluation"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 58,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "The impact of personalized recommendation on purchase intention under the background of big data",
+      "paper_id": "https://openalex.org/W4404126620",
+      "target": "Opportunity model for e-commerce recommendation: right product; right time",
+      "target_id": "https://openalex.org/W2015290529",
+      "seeds": [
+        "E-Commerce Product Recommendation Agents: Use, Characteristics, and Impact1",
+        "Diversity, Serendipity, Novelty, and Coverage: A Survey and Empirical Analysis of Beyond-Accuracy Objectives in Recommender Systems",
+        "Recommender systems survey"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 86,
+        "Text TF-IDF": 5,
+        "Text + co-citation": 5
+      }
+    },
+    {
+      "paper": "A graph attention network with contrastive learning for temporal review-based recommendations",
+      "paper_id": "https://openalex.org/W4394980264",
+      "target": "Self-supervised Graph Learning for Recommendation",
+      "target_id": "https://openalex.org/W3094605801",
+      "seeds": [
+        "Contrastive Multi-View Representation Learning on Graphs",
+        "Justifying Recommendations using Distantly-Labeled Reviews and Fine-Grained Aspects",
+        "Neural Attentional Rating Regression with Review-level Explanations"
+      ],
+      "train_citations": 8,
+      "ranks": {
+        "MostPop": 7,
+        "Text TF-IDF": 9,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Weighted Hybrid Recommendation System",
+      "paper_id": "https://openalex.org/W4416303420",
+      "target": "Improving Recommender Systems by Incorporating Social Contextual Information",
+      "target_id": "https://openalex.org/W2098655743",
+      "seeds": [
+        "A Survey of Collaborative Filtering Techniques",
+        "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+        "Latent semantic models for collaborative filtering"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 94,
+        "Text TF-IDF": 7,
+        "Text + co-citation": 13
+      }
+    },
+    {
+      "paper": "Session-based Recommendation Based on Long-term and Short-term Interest Incorporating Social Information",
+      "paper_id": "https://openalex.org/W4402150499",
+      "target": "Graph Neural Networks for Social Recommendation",
+      "target_id": "https://openalex.org/W2914721378",
+      "seeds": [
+        "Neural Attentive Session-based Recommendation",
+        "Amazon.com recommendations: item-to-item collaborative filtering",
+        "Session-Based Social Recommendation via Dynamic Graph Attention Networks"
+      ],
+      "train_citations": 21,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 4,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Graph contrast learning for recommendation based on relational graph convolutional neural network",
+      "paper_id": "https://openalex.org/W4402547013",
+      "target": "Hypergraph Neural Networks",
+      "target_id": "https://openalex.org/W2892880750",
+      "seeds": [
+        "BPR: Bayesian Personalized Ranking from Implicit Feedback",
+        "Reinforcement Knowledge Graph Reasoning for Explainable Recommendation",
+        "Graph Convolutional Matrix Completion"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 34,
+        "Text TF-IDF": 2,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "Dual-Tower Counterfactual Session-Aware Recommender System",
+      "paper_id": "https://openalex.org/W4399675062",
+      "target": "Recurrent Recommender Networks",
+      "target_id": "https://openalex.org/W2583674722",
+      "seeds": [
+        "Personalized point-of-interest recommendation by mining users' preference transition",
+        "Recurrent Neural Networks with Top-k Gains for Session-based Recommendations",
+        "A Survey on Session-based Recommender Systems"
+      ],
+      "train_citations": 16,
+      "ranks": {
+        "MostPop": 5,
+        "Text TF-IDF": 6,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "ReCRec: Reasoning the Causes of Implicit Feedback for Debiased Recommendation",
+      "paper_id": "https://openalex.org/W4400413127",
+      "target": "Mind the gaps: weighting the unknown in large-scale one-class collaborative filtering",
+      "target_id": "https://openalex.org/W2023603028",
+      "seeds": [
+        "Position Bias in Recommender Systems for Digital Libraries",
+        "Top-K Off-Policy Correction for a REINFORCE Recommender System",
+        "Graph Convolutional Matrix Completion"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 84,
+        "Text TF-IDF": 52,
+        "Text + co-citation": 61
+      }
+    },
+    {
+      "paper": "KGIE: Knowledge graph convolutional network for recommender system with interactive embedding",
+      "paper_id": "https://openalex.org/W4394935158",
+      "target": "Advances in Collaborative Filtering",
+      "target_id": "https://openalex.org/W2165949563",
+      "seeds": [
+        "Adam: A Method for Stochastic Optimization",
+        "Interpretable and Efficient Heterogeneous Graph Convolutional Network",
+        "Collaborative Knowledge Base Embedding for Recommender Systems"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 47,
+        "Text TF-IDF": 33,
+        "Text + co-citation": 44
+      }
+    },
+    {
+      "paper": "MMKG-PAR: Multi-Modal Knowledge Graphs-Based Personalized Attraction Recommendation",
+      "paper_id": "https://openalex.org/W4392558162",
+      "target": "Neural Graph Collaborative Filtering",
+      "target_id": "https://openalex.org/W2945827670",
+      "seeds": [
+        "A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",
+        "Adam: A Method for Stochastic Optimization",
+        "Content-Based Citation Recommendation"
+      ],
+      "train_citations": 49,
+      "ranks": {
+        "MostPop": 1,
+        "Text TF-IDF": 7,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "LMACL: Improving Graph Collaborative Filtering with Learnable Model Augmentation Contrastive Learning",
+      "paper_id": "https://openalex.org/W4394734565",
+      "target": "Attentive Collaborative Filtering: Multimedia Recommendation with Item- and Component-Level Attention",
+      "target_id": "https://openalex.org/W2741249238",
+      "seeds": [
+        "Self-supervised Learning for Large-scale Item Recommendations",
+        "Matrix Factorization Techniques for Recommender Systems",
+        "Neural Collaborative Filtering"
+      ],
+      "train_citations": 10,
+      "ranks": {
+        "MostPop": 4,
+        "Text TF-IDF": 14,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Heterogeneous Spatio-Temporal Graph Contrastive Learning for Point-of-Interest Recommendation",
+      "paper_id": "https://openalex.org/W4402449845",
+      "target": "Momentum Contrast for Unsupervised Visual Representation Learning",
+      "target_id": "https://openalex.org/W3035524453",
+      "seeds": [
+        "LGLMF: Local Geographical Based Logistic Matrix Factorization Model for POI Recommendation",
+        "node2vec: Scalable Feature Learning for Networks",
+        "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 38,
+        "Text TF-IDF": 41,
+        "Text + co-citation": 24
+      }
+    },
+    {
+      "paper": "BiGCAN: A novel SRS-based bidirectional graph Convolution Attention Network for dynamic user preference and next-item recommendation",
+      "paper_id": "https://openalex.org/W4404905517",
+      "target": "A Neural Collaborative Filtering Model with Interaction-based Neighborhood",
+      "target_id": "https://openalex.org/W2767669124",
+      "seeds": [
+        "Bayesian probabilistic matrix factorization using Markov chain Monte Carlo",
+        "Dynamic Explainable Recommendation Based on Neural Attentive Models",
+        "A Comprehensive Survey on Graph Neural Networks"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 27,
+        "Text TF-IDF": 14,
+        "Text + co-citation": 22
+      }
+    },
+    {
+      "paper": "Leveraging multiple behaviors and explicit preferences for job recommendation",
+      "paper_id": "https://openalex.org/W4401840677",
+      "target": "Embedding Entities and Relations for Learning and Inference in Knowledge Bases",
+      "target_id": "https://openalex.org/W1533230146",
+      "seeds": [
+        "Translating Embeddings for Modeling Multi-relational Data",
+        "Convolutional 2D Knowledge Graph Embeddings",
+        "PathSim: meta path-based top-K similarity search in heterogeneous information networks"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 64,
+        "Text TF-IDF": 12,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "A benchmark for graph-based dynamic recommendation systems",
+      "paper_id": "https://openalex.org/W4402930253",
+      "target": "Fast Graph Representation Learning with PyTorch Geometric",
+      "target_id": "https://openalex.org/W2918342466",
+      "seeds": [
+        "Geometric Deep Learning on Graphs and Manifolds Using Mixture Model CNNs",
+        "Advances in neural information processing systems 7",
+        "The MovieLens Datasets: History and Context"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 70,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Robust Collaborative Filtering to Popularity Distribution Shift",
+      "paper_id": "https://openalex.org/W4387580087",
+      "target": "Disentangling User Interest and Conformity for Recommendation with Causal Embedding",
+      "target_id": "https://openalex.org/W3156622960",
+      "seeds": [
+        "LightGCN: Simplifying and Powering Graph Convolution Network for Recommendation",
+        "Controlling Popularity Bias in Learning-to-Rank Recommendation",
+        "Knowledge-aware Graph Neural Networks with Label Smoothness Regularization for Recommender Systems"
+      ],
+      "train_citations": 4,
+      "ranks": {
+        "MostPop": 39,
+        "Text TF-IDF": 1,
+        "Text + co-citation": 1
+      }
+    },
+    {
+      "paper": "Do personal recommendations need to be personalized? Investigating the relationships between student differences and educational recommendations",
+      "paper_id": "https://openalex.org/W4405488503",
+      "target": "Evaluating Recommender Systems for Technology Enhanced Learning: A Quantitative Survey",
+      "target_id": "https://openalex.org/W1452699976",
+      "seeds": [
+        "Panorama of Recommender Systems to Support Learning",
+        "E-Learning personalization based on hybrid recommendation strategy and learning style identification",
+        "Exploring Multi-Objective Exercise Recommendations in Online Education Systems"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 30,
+        "Text TF-IDF": 10,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "Twit-CoFiD: a hybrid recommender system based on tweet sentiment analysis",
+      "paper_id": "https://openalex.org/W4400089053",
+      "target": "VADER: A Parsimonious Rule-Based Model for Sentiment Analysis of Social Media Text",
+      "target_id": "https://openalex.org/W2099813784",
+      "seeds": [
+        "Application of Dimensionality Reduction in Recommender System - A Case Study",
+        "Toward the next generation of recommender systems: a survey of the state-of-the-art and possible extensions",
+        "Proximal maximum margin matrix factorization for collaborative filtering"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 94,
+        "Text TF-IDF": 13,
+        "Text + co-citation": 21
+      }
+    },
+    {
+      "paper": "The Implementation of Recommender Systems for Mental Health Recovery Narratives: Evaluation of Use and Performance",
+      "paper_id": "https://openalex.org/W4391840077",
+      "target": "Evaluating collaborative filtering recommender systems",
+      "target_id": "https://openalex.org/W1971040550",
+      "seeds": [
+        "Item recommendation based on context-aware model for personalized u-healthcare service",
+        "Rank and relevance in novelty and diversity metrics for recommender systems",
+        "Improving recommendation lists through topic diversification"
+      ],
+      "train_citations": 33,
+      "ranks": {
+        "MostPop": 2,
+        "Text TF-IDF": 10,
+        "Text + co-citation": 2
+      }
+    },
+    {
+      "paper": "CARE: Context-aware attention interest redistribution for session-based recommendation",
+      "paper_id": "https://openalex.org/W4400624680",
+      "target": "Disentangled Self-Supervision in Sequential Recommenders",
+      "target_id": "https://openalex.org/W3080374445",
+      "seeds": [
+        "Session-Based Recommendation with Graph Neural Networks",
+        "Beyond Clicks: Modeling Multi-Relational Item Graph for Session-Based Target Behavior Prediction",
+        "STAMP: Short-Term Attention/Memory Priority Model for Session-based Recommendation"
+      ],
+      "train_citations": 3,
+      "ranks": {
+        "MostPop": 65,
+        "Text TF-IDF": 44,
+        "Text + co-citation": 31
+      }
+    },
+    {
+      "paper": "Disentangled-feature and composite-prior VAE on social recommendation for new users",
+      "paper_id": "https://openalex.org/W4391180219",
+      "target": "Trust-based collaborative filtering: tackling the cold start problem using regular equivalence",
+      "target_id": "https://openalex.org/W2885907941",
+      "seeds": [
+        "Trust-Aware Collaborative Filtering for Recommender Systems",
+        "Dual Graph Attention Networks for Deep Latent Representation of Multifaceted Social Effects in Recommender Systems",
+        "Enhancing Social Recommendation With Adversarial Graph Convolutional Networks"
+      ],
+      "train_citations": 2,
+      "ranks": {
+        "MostPop": 72,
+        "Text TF-IDF": 19,
+        "Text + co-citation": 3
+      }
+    },
+    {
+      "paper": "AI Powered Event Organizer",
+      "paper_id": "https://openalex.org/W4396903800",
+      "target": "Neighbor Selection and Weighting in User-Based Collaborative Filtering: A Performance Prediction Approach",
+      "target_id": "https://openalex.org/W2150978351",
+      "seeds": [
+        "Recommender Systems: Introduction and Challenges",
+        "Recommendation systems: Principles, methods and evaluation",
+        "Item-based top- N recommendation algorithms"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 97,
+        "Text TF-IDF": 64,
+        "Text + co-citation": 70
+      }
+    },
+    {
+      "paper": "GACRec: Generative adversarial contrastive learning for improved long-tail item recommendation",
+      "paper_id": "https://openalex.org/W4399731493",
+      "target": "The long tail of recommender systems and how to leverage it",
+      "target_id": "https://openalex.org/W2023954349",
+      "seeds": [
+        "Meta-learning on Heterogeneous Information Networks for Cold-start Recommendation",
+        "Graph Convolutional Neural Networks for Web-Scale Recommender Systems",
+        "Neural Graph Collaborative Filtering"
+      ],
+      "train_citations": 5,
+      "ranks": {
+        "MostPop": 25,
+        "Text TF-IDF": 63,
+        "Text + co-citation": 60
+      }
+    },
+    {
+      "paper": "Natural noise management in collaborative recommender systems over time-related information",
+      "paper_id": "https://openalex.org/W4400414312",
+      "target": "Collaborative filtering with temporal dynamics",
+      "target_id": "https://openalex.org/W2057763140",
+      "seeds": [
+        "A Survey of Accuracy Evaluation Metrics of Recommendation Tasks",
+        "A Survey on Conversational Recommender Systems",
+        "Recommender systems survey"
+      ],
+      "train_citations": 1,
+      "ranks": {
+        "MostPop": 86,
+        "Text TF-IDF": 16,
+        "Text + co-citation": 26
+      }
+    }
+  ]
+}

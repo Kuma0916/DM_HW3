@@ -1,0 +1,81 @@
+# G12 paper recommendation experiment
+
+GitHub repository: https://github.com/Kuma0916/DM_HW3
+
+The main experiment is a frozen, reproducible subset of Stanford OGB
+`ogbl-citation2`. The research question is whether draft/seed-paper text and
+training-only co-citation paths help rank a hidden reference, especially one
+with low training citation degree. See `OGB_PROTOCOL.md` for the protocol and
+`results/ogb.json` for all measured results. The earlier OpenAlex pilot remains
+in the second half of this README.
+
+## Reproduce the fixed OGB experiment
+
+Download the [official archive](https://ogb.stanford.edu/docs/linkprop/) from
+Stanford. It is 2,293,454,318 bytes and its SHA-256 is
+`f8502b935ea8f0a7bea5eb130991ca337cd26cad7f231cc9f5546fe076f4be53`.
+The zip and extracted dataset are deliberately excluded from Git.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install numpy==2.5.5 scipy==1.18.1 pandas==3.1.1 matplotlib==3.11.2
+.venv/bin/pip install torch==2.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
+# On this server, keep the multi-GB archive and caches on scratch.
+mkdir -p /scratch/pxshao/DM/HW3/paper_rec/ogb
+ln -s /scratch/pxshao/DM/HW3/paper_rec/ogb data/ogb
+curl -L --fail -o data/ogb/citation-v2.zip https://snap.stanford.edu/ogb/data/linkproppred/citation-v2.zip
+sha256sum data/ogb/citation-v2.zip
+unzip -q data/ogb/citation-v2.zip -d data/ogb
+.venv/bin/python ogb_experiment.py
+.venv/bin/python ogb_cases.py
+```
+
+`ogb_cases.py` calls OpenAlex only **after** ranking to resolve MAG IDs to
+human-readable titles. Titles are never model features. Its output is stored
+in `results/ogb_cases.json`. The core experiment is independent of OpenAlex.
+`results/ogb_run.log` and `results/ogb_cases_run.log` are local logs. The graph
+and normalized features are cached under `data/ogb/` after first execution.
+On this server that path is a symlink to
+`/scratch/pxshao/DM/HW3/paper_rec/ogb`; on another machine, substitute a
+local storage path. The `data/ogb` symlink and its 7.1 GB contents are ignored
+by Git.
+
+`plot_ogb.py` recreates experiment figures locally from saved results. Generated
+PDFs and non-experiment artifacts are excluded from this repository.
+
+The OGB study is a 2,000-question sample from each official validation and
+test split, plus a post-hoc source-disjoint test subset. It is not a leaderboard
+submission. Validation and test use different held-out citations from the
+same source papers; see the report for the overlap audit. The official 1,000
+negative candidates are random unreferenced old papers, not judged irrelevant.
+No GPU is needed. Download and first-time preprocessing are excluded from
+warm-cache runtime measurements.
+
+## Earlier OpenAlex pilot
+
+Research question: Given a draft manuscript and three seed references, does
+co-citation information help rank another relevant reference, particularly one
+with few earlier citations?
+
+The pilot uses a reproducible random sample of OpenAlex articles whose primary
+topic is `T10203` (Recommender Systems and Techniques). Publication year 2021–22
+is the training period, 2023 is validation, and 2024 is the one-time test.
+Only citations from sampled training articles form the co-citation graph and
+popularity counts. Titles and abstracts of reference candidates are fetched
+separately. OpenAlex's current metadata is not a historical snapshot; see the
+limitations in the generated report before treating this as a final result.
+
+Run with Python 3 standard library:
+
+```bash
+python3 fetch.py
+python3 evaluate.py
+```
+
+The first command downloads sample articles and candidate metadata. The second
+freezes the evaluation questions, tunes one fusion weight on validation, runs
+the test once, and writes `results/pilot.json` and `results/pilot.md`.
+
+Sources: https://help.openalex.org/data/works/ and
+https://help.openalex.org/api/paging/ . OpenAlex API calls without a key have a
+shared daily budget. The scripts stop on HTTP errors and can be resumed.

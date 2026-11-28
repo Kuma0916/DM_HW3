@@ -1,0 +1,224 @@
+[
+  {
+    "split_row": 6053,
+    "source": 1209699,
+    "target": 1009081,
+    "seeds": [
+      801547,
+      1235956,
+      2267437
+    ],
+    "target_train_degree": 2,
+    "rank": {
+      "MostPop": 550,
+      "Text": 165,
+      "Text+raw": 1,
+      "Text+corrected": 1
+    },
+    "text_score": 0.8657367825508118,
+    "raw_cocitation_score": 1.0,
+    "corrected_cocitation_score": 1.0,
+    "label": "low-degree success",
+    "bridges": [
+      {
+        "seed": 801547,
+        "shared_citer_count": 0,
+        "example_citer": null
+      },
+      {
+        "seed": 1235956,
+        "shared_citer_count": 1,
+        "example_citer": 383752
+      },
+      {
+        "seed": 2267437,
+        "shared_citer_count": 0,
+        "example_citer": null
+      }
+    ],
+    "paper_display": {
+      "1209699": {
+        "mag": 2796832653,
+        "title": "Ultra-short-period Planets from Secular Chaos",
+        "year": 2019,
+        "openalex": "https://openalex.org/W2796832653"
+      },
+      "1009081": {
+        "mag": 2787876915,
+        "title": "Chaotic Excitation and Tidal Damping in the GJ 876 System",
+        "year": 2018,
+        "openalex": "https://openalex.org/W2787876915"
+      },
+      "801547": {
+        "mag": 2787303338,
+        "title": "Hierarchical Bayesian calibration of tidal orbit decay rates among hot Jupiters",
+        "year": 2018,
+        "openalex": "https://openalex.org/W2787303338"
+      },
+      "1235956": {
+        "mag": 2788518763,
+        "title": "About 30% of Sun-like Stars Have Kepler-like Planetary Systems: A Study of Their Intrinsic Architecture",
+        "year": 2018,
+        "openalex": "https://openalex.org/W2788518763"
+      },
+      "2267437": {
+        "mag": 2774695731,
+        "title": "The California-Kepler Survey. IV. Metal-rich Stars Host a Greater Diversity of Planets",
+        "year": 2018,
+        "openalex": "https://openalex.org/W2774695731"
+      },
+      "383752": {
+        "mag": 2920349834,
+        "title": "Obliquity-driven sculpting of exoplanetary systems",
+        "year": 2019,
+        "openalex": "https://openalex.org/W2920349834"
+      }
+    }
+  },
+  {
+    "split_row": 196,
+    "source": 733897,
+    "target": 1699970,
+    "seeds": [
+      251794,
+      275281,
+      914862
+    ],
+    "target_train_degree": 13,
+    "rank": {
+      "MostPop": 178,
+      "Text": 397,
+      "Text+raw": 1,
+      "Text+corrected": 1
+    },
+    "text_score": 0.8613426685333252,
+    "raw_cocitation_score": 1.0,
+    "corrected_cocitation_score": 1.0,
+    "label": "medium-degree success",
+    "bridges": [
+      {
+        "seed": 251794,
+        "shared_citer_count": 3,
+        "example_citer": 1022859
+      },
+      {
+        "seed": 275281,
+        "shared_citer_count": 0,
+        "example_citer": null
+      },
+      {
+        "seed": 914862,
+        "shared_citer_count": 0,
+        "example_citer": null
+      }
+    ],
+    "paper_display": {
+      "733897": {
+        "mag": 2996830807,
+        "title": "Sound response of baker’s yeast and aqueous solutions to external influences investigated by interferometry",
+        "year": 2019,
+        "openalex": "https://openalex.org/W2996830807"
+      },
+      "1699970": {
+        "mag": 2060042903,
+        "title": "Coherent phase microscopy of intracellular processes",
+        "year": 2001,
+        "openalex": "https://openalex.org/W2060042903"
+      },
+      "251794": {
+        "mag": 2014002533,
+        "title": "Measurement of the integral refractive index and dynamic cell morphometry of living cells with digital holographic microscopy",
+        "year": 2005,
+        "openalex": "https://openalex.org/W2014002533"
+      },
+      "275281": {
+        "mag": 2030846558,
+        "title": "Laser speckle-imaging of blood microcirculation in the brain cortex of laboratory rats in stress",
+        "year": 2012,
+        "openalex": "https://openalex.org/W2030846558"
+      },
+      "914862": {
+        "mag": 2007475885,
+        "title": "Acoustic analogues of nonlinear-optics phenomena",
+        "year": 1986,
+        "openalex": "https://openalex.org/W2007475885"
+      },
+      "1022859": {
+        "mag": 2032940050,
+        "title": "A high-speed modulation interference microscope for biomedical studies",
+        "year": 2009,
+        "openalex": "https://openalex.org/W2032940050"
+      }
+    }
+  },
+  {
+    "split_row": 6050,
+    "source": 459016,
+    "target": 412298,
+    "seeds": [
+      175046,
+      183445,
+      310774
+    ],
+    "target_train_degree": 0,
+    "rank": {
+      "MostPop": 828,
+      "Text": 3,
+      "Text+raw": 12,
+      "Text+corrected": 11
+    },
+    "text_score": 0.9427635669708252,
+    "raw_cocitation_score": 0.0,
+    "corrected_cocitation_score": 0.0,
+    "label": "zero-degree failure",
+    "bridges": [
+      {
+        "seed": 175046,
+        "shared_citer_count": 0,
+        "example_citer": null
+      },
+      {
+        "seed": 183445,
+        "shared_citer_count": 0,
+        "example_citer": null
+      },
+      {
+        "seed": 310774,
+        "shared_citer_count": 0,
+        "example_citer": null
+      }
+    ],
+    "paper_display": {
+      "459016": {
+        "mag": 2996062088,
+        "title": "Specific heat, entropy and magnetic properties of high Tc superconductivity within the planar t−t′−J−V model",
+        "year": 2019,
+        "openalex": "https://openalex.org/W2996062088"
+      },
+      "412298": {
+        "mag": 2794601920,
+        "title": "Relevance of inter-site Coulomb repulsion on high-T superconductivity within t−J−V model",
+        "year": 2018,
+        "openalex": "https://openalex.org/W2794601920"
+      },
+      "175046": {
+        "mag": 1485300768,
+        "title": "Possible highT c superconductivity in the Ba?La?Cu?O system",
+        "year": 1986,
+        "openalex": "https://openalex.org/W1485300768"
+      },
+      "183445": {
+        "mag": 2038973877,
+        "title": "Ground-State Properties of the Frustrated 2D Quarter-Filled Hubbard Model",
+        "year": 2014,
+        "openalex": "https://openalex.org/W2038973877"
+      },
+      "310774": {
+        "mag": 2500710013,
+        "title": "Doping-dependent charge order correlations in electron-doped cuprates",
+        "year": 2016,
+        "openalex": "https://openalex.org/W2500710013"
+      }
+    }
+  }
+]
