@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "worse_share_all": 0.117,
+  "worse_n": 234,
+  "worse_without_path_share": 0.9230769230769231,
+  "by_slice": {
+   "degree_0_2": 0.25,
+   "degree_3_20": 0.12893982808022922,
+   "degree_gt_20": 0.04966887417218543
+  }
+ },
+ "corrected": {
+  "worse_share_all": 0.121,
+  "worse_n": 242,
+  "worse_without_path_share": 0.8884297520661157,
+  "by_slice": {
+   "degree_0_2": 0.24494949494949494,
+   "degree_3_20": 0.12177650429799428,
+   "degree_gt_20": 0.06622516556291391
+  }
+ }
+}

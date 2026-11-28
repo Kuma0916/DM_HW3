@@ -1,0 +1,37 @@
+{
+ "nodes": 2927963,
+ "train_edges": 30387995,
+ "density": 3.5446309557772396e-06,
+ "in_degree": {
+  "zero": 0.21004500398399842,
+  "le2": 0.4490353874007288,
+  "median": 3.0,
+  "max": 9990
+ },
+ "top5pct_share_of_citations": 0.46161874121672064,
+ "out_degree": {
+  "median": 6.0,
+  "mean": 10.378544742539438
+ },
+ "node_year": {
+  "min": 1901,
+  "max": 2019
+ },
+ "valid": {
+  "questions": 86596,
+  "source_years": {
+   "2019": 86596
+  },
+  "target_year_max": 2019,
+  "negatives_per_question": 1000
+ },
+ "test": {
+  "questions": 86596,
+  "source_years": {
+   "2019": 86596
+  },
+  "target_year_max": 2019,
+  "negatives_per_question": 1000
+ },
+ "train_source_year_max": 2019
+}

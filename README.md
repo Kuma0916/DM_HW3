@@ -51,6 +51,28 @@ negative candidates are random unreferenced old papers, not judged irrelevant.
 No GPU is needed. Download and first-time preprocessing are excluded from
 warm-cache runtime measurements.
 
+## Strict-time analysis (main results of the report)
+
+The official `ogbl-citation2` training graph also holds citations made by other 2019
+papers, the year of every validation and test source. The report uses only information
+available when a manuscript is written, so co-citation and popularity are rebuilt from
+citations made by papers published in 2018 or earlier. Questions, known references,
+candidates, features, the alpha grid and the selection rule are those of
+`ogb_experiment.py`, whose functions the scripts reuse.
+
+Run after `ogb_experiment.py` has built the caches under `data/ogb/`:
+
+```bash
+.venv/bin/python strict/01_data_stats.py      # dataset statistics
+.venv/bin/python strict/02_strict_time.py     # alpha on validation, test once
+.venv/bin/python strict/03_strict_analysis.py # slices, disjoint test, coverage, cases
+.venv/bin/python strict/04_path_by_slice.py   # co-citation path share by citation count
+.venv/bin/python strict/05_failures.py        # where co-citation ranks lower than text
+```
+
+Outputs are in `results/strict/`. `03_strict_analysis.py` calls OpenAlex only after
+ranking, to show paper titles in the case study.
+
 ## Earlier OpenAlex pilot
 
 Research question: Given a draft manuscript and three seed references, does
