@@ -1,0 +1,36 @@
+{
+ "questions": 2000,
+ "alpha_raw": 0.6,
+ "worse_share": 0.107,
+ "worse_n": 214,
+ "worse_without_cocitation_path": 0.9532710280373832,
+ "worse_without_path_but_with_coupling": 0.3872549019607843,
+ "evidence_all": {
+  "cocitation": 0.585,
+  "coupling": 0.541,
+  "either": 0.7365
+ },
+ "by_slice": {
+  "degree_0_2": {
+   "n": 407,
+   "worse_share": 0.2457002457002457,
+   "cocitation_evidence": 0.14742014742014742,
+   "coupling_evidence": 0.48157248157248156,
+   "coupling_evidence_when_no_cocitation": 0.44668587896253603
+  },
+  "degree_3_20": {
+   "n": 699,
+   "worse_share": 0.10014306151645208,
+   "cocitation_evidence": 0.580829756795422,
+   "coupling_evidence": 0.5593705293276109,
+   "coupling_evidence_when_no_cocitation": 0.35494880546075086
+  },
+  "degree_gt_20": {
+   "n": 894,
+   "worse_share": 0.049217002237136466,
+   "cocitation_evidence": 0.7874720357941835,
+   "coupling_evidence": 0.5536912751677853,
+   "coupling_evidence_when_no_cocitation": 0.23157894736842105
+  }
+ }
+}

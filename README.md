@@ -76,6 +76,24 @@ Run after `ogb_experiment.py` has built the caches under `data/ogb/`:
 .venv/bin/python strict/11_judge_checks.py    # robustness: question samples, random known refs, harder negatives, CIs
 ```
 
+Follow-up checks (shared helpers in `strict/_common.py`; outputs in `results/strict/`):
+
+```bash
+.venv/bin/python strict/12_valid_failures.py   # failure analysis on validation only: motivates coupling without the test set
+.venv/bin/python strict/13_fresh_test.py       # all 80,695 test rows whose source was never used before, scored once; + PureSVD baseline
+.venv/bin/python strict/14_hard_negatives.py   # same questions with same-topic or same-popularity negatives; alphas retuned on validation
+.venv/bin/python strict/15_num_seeds.py        # 1 / 3 / 5 known references, and 3 random instead of lowest node ID
+.venv/bin/python strict/16_design_sweep.py     # count transform (log1p/sqrt/linear/binary) x evidence weight w, alpha retuned on validation
+.venv/bin/python strict/17_path_audit.py       # 50 displayed reasons checked against raw edges and OpenAlex; writes path_rating.csv for human rating
+.venv/bin/python strict/18_timing.py           # one unified cost benchmark (build + per-question ms) for every method
+```
+
+`17_path_audit.py` and the case scripts call OpenAlex only after ranking, to show titles and to audit reasons.
+`results/strict/path_rating.csv` is filled in by team members (relevance and understandability, 1-5).
+
+`05_failures.py` and `07_coupling.py` looked at test questions while designing the combined method, so the
+fresh test of `13_fresh_test.py` (alphas frozen to `final.json`) is the clean estimate of the final method.
+
 Co-citation and bibliographic coupling are both computed from the strict graph; the report's final method averages
 them and fuses the result with text. Outputs are in `results/strict/`. `03_strict_analysis.py` calls OpenAlex only after
 ranking, to show paper titles in the case study.

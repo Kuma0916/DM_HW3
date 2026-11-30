@@ -1,0 +1,59 @@
+{
+ "machine": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpus": 20
+ },
+ "build_seconds": {
+  "load_features_graph_and_strict_graph": 58.439409300044645,
+  "pure_svd_64": 102.09920619998593
+ },
+ "inference": {
+  "MostPop": {
+   "ms_per_question_median": 0.006815450004069135,
+   "repeats": [
+    0.007746699993731454,
+    0.00675620001857169,
+    0.006815450004069135
+   ]
+  },
+  "text": {
+   "ms_per_question_median": 2.328498050017515,
+   "repeats": [
+    3.07465225001215,
+    2.328498050017515,
+    2.2964719500159845
+   ]
+  },
+  "text_and_cocitation": {
+   "ms_per_question_median": 3.353208150016144,
+   "repeats": [
+    3.349015549989417,
+    3.49057829999947,
+    3.353208150016144
+   ]
+  },
+  "coupling": {
+   "ms_per_question_median": 8.279860199982068,
+   "repeats": [
+    8.279860199982068,
+    8.253541050013155,
+    8.300525250000646
+   ]
+  },
+  "pure_svd": {
+   "ms_per_question_median": 0.22240704999421723,
+   "repeats": [
+    0.22240704999421723,
+    0.2405428999918513,
+    0.21691114999703132
+   ]
+  },
+  "cocitation_only": {
+   "ms_per_question_median": 1.0247100999986287
+  },
+  "final_method_total": {
+   "ms_per_question_median": 11.633068349998211
+  }
+ }
+}

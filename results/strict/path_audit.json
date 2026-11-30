@@ -1,0 +1,981 @@
+{
+ "questions": 2000,
+ "reasons_per_kind": 25,
+ "pool_sizes": {
+  "cocitation": 3088,
+  "coupling": 4700
+ },
+ "top10_with_any_evidence": 0.3211,
+ "summary": {
+  "cocitation": {
+   "n": 25,
+   "raw_edges_ok": 25,
+   "year_ok": 25,
+   "openalex_confirmed": 22,
+   "openalex_not_confirmed": 1,
+   "openalex_missing": 2,
+   "answers_among_sampled": 9
+  },
+  "coupling": {
+   "n": 25,
+   "raw_edges_ok": 25,
+   "year_ok": 25,
+   "openalex_confirmed": 22,
+   "openalex_not_confirmed": 1,
+   "openalex_missing": 2,
+   "answers_among_sampled": 6
+  }
+ },
+ "reasons": [
+  {
+   "kind": "cocitation",
+   "question": 1666,
+   "source": 811639,
+   "seed": 506104,
+   "candidate": 1457390,
+   "link": 1982677,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Ultracold collisions of Cs atoms in excited Zeeman and hyperfine states",
+    "seed": "Feshbach resonances in ultracold gases",
+    "candidate": "Controlling molecular orientation through radiative rotational transitions in strong static electric fields",
+    "link": "Manipulation of molecules with electromagnetic fields"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1572,
+   "source": 157568,
+   "seed": 48904,
+   "candidate": 273462,
+   "link": 2665036,
+   "is_answer": 0,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Recent progress and remaining challenges of 2D material-based terahertz detectors",
+    "seed": "The electronic properties of graphene",
+    "candidate": "Extrinsic anomalous Hall conductivity of a topologically nontrivial conduction band",
+    "link": "Theory of Magnetic Response and Hall Effect in Bulk Rashba System"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 813,
+   "source": 582644,
+   "seed": 65892,
+   "candidate": 1483530,
+   "link": 2327108,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Hybrid neutron stars in the Thomas-Fermi theory",
+    "seed": "THE NANOGRAV NINE-YEAR DATA SET: MASS AND GEOMETRIC MEASUREMENTS OF BINARY MILLISECOND PULSARS",
+    "candidate": "Evolution of neutron star magnetic fields",
+    "link": "Formation of Double Neutron Star Systems"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1549,
+   "source": 616821,
+   "seed": 476360,
+   "candidate": 1572764,
+   "link": 1957427,
+   "is_answer": 0,
+   "top10_rank": 4,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Patterns of water in light",
+    "seed": "The physics of dipolar bosonic quantum gases",
+    "candidate": "Stau-catalyzed 6Li production in big-bang nucleosynthesis",
+    "link": "Theory and application of explicitly correlated Gaussians"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 529,
+   "source": 2596088,
+   "seed": 38743,
+   "candidate": 2847817,
+   "link": 348309,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Manufacturing cosmic rays in the evolving dynamical states of galaxy clusters",
+    "seed": "Particle acceleration at astrophysical shocks: A theory of cosmic ray origin",
+    "candidate": "XMM-Newton EPIC observation of the galaxy cluster A 3667",
+    "link": "Shocks and cold fronts in galaxy clusters"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 23,
+   "source": 178226,
+   "seed": 194844,
+   "candidate": 2694257,
+   "link": 1731717,
+   "is_answer": 0,
+   "top10_rank": 4,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "missing",
+   "titles": {
+    "source": "Note on monopole operators in Chern-Simons-matter theories",
+    "seed": "Notes on SUSY gauge theories on three-sphere",
+    "candidate": "The volume conjecture, perturbative knot invariants, and recursion relations for topological strings",
+    "link": null
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 643,
+   "source": 2779411,
+   "seed": 24194,
+   "candidate": 1551223,
+   "link": 664205,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "The structure of the Mg ii broad line emitting region in Type 1 AGNs",
+    "seed": "An Empirical Ultraviolet Template for Iron Emission in Quasars as Derived from I Zwicky 1",
+    "candidate": "Faint-end quasar luminosity functions from cosmological hydrodynamic simulations",
+    "link": "THE SDSS-III BARYON OSCILLATION SPECTROSCOPIC SURVEY: THE QUASAR LUMINOSITY FUNCTION FROM DATA RELEASE NINE"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1765,
+   "source": 1282903,
+   "seed": 194252,
+   "candidate": 1079646,
+   "link": 844709,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "missing",
+   "titles": {
+    "source": "Radiogenic backgrounds in the NEXT double beta decay experiment",
+    "seed": "Near-intrinsic energy resolution for 30–662 keV gamma rays in a high pressure xenon electroluminescent TPC",
+    "candidate": null,
+    "link": "Measurement of radon-induced backgrounds in the NEXT double beta decay experiment"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1903,
+   "source": 917320,
+   "seed": 127486,
+   "candidate": 314672,
+   "link": 1113680,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "New Entropic Inequalities for Qudit (Spin j = 9/2)",
+    "seed": "Proof of the strong subadditivity of quantum-mechanical entropy",
+    "candidate": "Entropic Inequalities and Properties of Some Special Functions",
+    "link": "Maps of Matrices and Portrait Maps of the Density Operators of Composite and Noncomposite Systems"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1082,
+   "source": 2259452,
+   "seed": 82467,
+   "candidate": 2315850,
+   "link": 2123885,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "The first supermassive black holes: indications from models for future observations",
+    "seed": "Hierarchical galaxy formation",
+    "candidate": "The Tully-Fisher relations of early-type spiral and S0 galaxies",
+    "link": "The ATLAS3D project – XX. Mass–size and mass–σ distributions of early-type galaxies: bulge fraction drives kinematics, mass-to-light ratio, molecular gas fraction and stellar initial mass function"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1396,
+   "source": 988321,
+   "seed": 2478,
+   "candidate": 1037028,
+   "link": 1930432,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Reflection, transmission, and absorption of circularly polarized electromagnetic waves in a moving collisional magnetized plasma slab with inhomogeneous collision frequency and density",
+    "seed": "Calculation of the Effect on the Reflection of the Plane Electromagnetic Wave for Non-Magnetized Plasma with Different Electron Density Distributions",
+    "candidate": "Properties of Propagation of Electromagnetic Wave in a Multilayer Radar-Absorbing Structure With Plasma- and Radar-Absorbing Material",
+    "link": "Terahertz waves propagation through an inhomogeneous collisional magnetized plasma slab"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 778,
+   "source": 305000,
+   "seed": 557395,
+   "candidate": 2722615,
+   "link": 1539703,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Plasmon induced brightening of dark exciton in monolayer WSe2 for quantum optoelectronics",
+    "seed": "Radiative control of dark excitons at room temperature by nano-optical antenna-tip Purcell effect",
+    "candidate": "Probing dark excitons in atomically thin semiconductors via near-field coupling to surface plasmon polaritons",
+    "link": "Brightened spin-triplet interlayer excitons and optical selection rules in van der Waals heterobilayers"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 533,
+   "source": 2863002,
+   "seed": 332153,
+   "candidate": 2326807,
+   "link": 1129847,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "W1+∞ constraints for the hermitian one-matrix model",
+    "seed": "Modeling multiple M2-branes",
+    "candidate": "Giant magnon solution and dispersion relation in string theory in AdS3×S3×T4 with mixed flux",
+    "link": "AdS 3/CFT 2, finite-gap equations and massless modes"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1012,
+   "source": 132651,
+   "seed": 220539,
+   "candidate": 832755,
+   "link": 2781330,
+   "is_answer": 0,
+   "top10_rank": 7,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "not_confirmed",
+   "titles": {
+    "source": "Phenomenological NLO analysis of η production at the LHC in the collider and fixed-target modes",
+    "seed": "Review of Particle Physics",
+    "candidate": "Nonunitary deviation from the tribimaximal lepton mixing and its implications on neutrino oscillations",
+    "link": "Suppressed flavor changing neutral current in new physics with shared flavor symmetry"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 846,
+   "source": 399496,
+   "seed": 375560,
+   "candidate": 1596538,
+   "link": 243204,
+   "is_answer": 0,
+   "top10_rank": 4,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Evolution of the hard X-ray photon index in black-hole X-ray binaries: hints for accretion physics",
+    "seed": "The long-term X-ray spectral variability of AGN",
+    "candidate": "SUBARU HIGH-z EXPLORATION OF LOW-LUMINOSITY QUASARS (SHELLQs). I. DISCOVERY OF 15 QUASARS AND BRIGHT GALAXIES AT 5.7 < z < 6.9∗ †",
+    "link": "The 500 ks Chandra observation of the z = 6.31 QSO SDSS J1030 + 0524"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1554,
+   "source": 617011,
+   "seed": 1454663,
+   "candidate": 2520415,
+   "link": 817777,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": null,
+    "seed": "Bose glass and Mott glass of quasiparticles in a doped quantum magnet",
+    "candidate": "Competition of random and periodic potentials in interacting fermionic systems and classical equivalents: The Mott glass",
+    "link": "Quantum critical behavior of a three-dimensional superfluid-Mott glass transition"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 674,
+   "source": 300398,
+   "seed": 1428055,
+   "candidate": 2819301,
+   "link": 72667,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Single-phase mixing through a narrow gap",
+    "seed": "Characteristics of turbulent velocity and temperature in a wall channel of a heated rod bundle",
+    "candidate": "Large-scale turbulence phenomena in compound rectangular channels",
+    "link": "Simulation of turbulent flow and heat transfer in channels between rod bundles"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1588,
+   "source": 341598,
+   "seed": 332830,
+   "candidate": 2305108,
+   "link": 2172000,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Analysis of germanium waveguide laser performance under external phonon injection",
+    "seed": "An electrically pumped germanium laser",
+    "candidate": "Design of an electrically pumped SiGeSn/GeSn/SiGeSn double-heterostructure midinfrared laser",
+    "link": "Temperature dependent direct-bandgap light emission and optical gain of Ge"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 573,
+   "source": 760443,
+   "seed": 179709,
+   "candidate": 1357474,
+   "link": 605705,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Cherenkov‐excited luminescence scanned imaging using scanned beam differencing and iterative deconvolution in dynamic plan radiation delivery in a human breast phantom geometry",
+    "seed": "Optical properties of biological tissues: a review",
+    "candidate": "Nonlinear behavior of thermal lagging in concentric living tissues with Gaussian distribution source",
+    "link": "Thermal analysis of laser-irradiated tissue phantoms using dual phase lag model coupled with transient radiative transfer equation"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 94,
+   "source": 2398393,
+   "seed": 256411,
+   "candidate": 1162409,
+   "link": 2853605,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Measurement of photoionization cross-section of Li (2p, 3d) excited states using thermionic diode detector",
+    "seed": "Spectrally narrow pulsed dye laser without beam expander",
+    "candidate": "Efficient mid-infrared laser using 19-µm-pumped Ho:YAG and ZnGeP_2 optical parametric oscillators",
+    "link": "Ultrafast laser inscription: perspectives on future integrated applications"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 750,
+   "source": 1329251,
+   "seed": 236655,
+   "candidate": 581996,
+   "link": 75156,
+   "is_answer": 0,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "A tale of two airfoils: resolvent-based modelling of an oscillator versus an amplifier from an experimental mean",
+    "seed": "Spectral analysis of nonlinear flows",
+    "candidate": "Mode-switching and nonlinear effects in compressible flow over a cavity",
+    "link": "Experimental investigation of global structures in an incompressible cavity flow using time-resolved PIV"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1910,
+   "source": 2389914,
+   "seed": 1755919,
+   "candidate": 278461,
+   "link": 1610747,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Solid-State Bipolar Pulsed-Power Modulator Based on a Half-Bridge Power Cell Structure",
+    "seed": "Comparison Between Monopolar and Bipolar Microsecond Range Pulsed Electric Fields in Enhancement of Apple Juice Extraction",
+    "candidate": "Marx-Type Solid-State Bipolar Modulator Topologies: Performance Comparison",
+    "link": "Solid-State Bipolar Marx Modulator Modeling"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 1091,
+   "source": 48227,
+   "seed": 502538,
+   "candidate": 1507113,
+   "link": 81320,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "High spin states of the normally deformed bands of Y83",
+    "seed": "Termination of rotational bands: disappearance of quantum many-body collectivity",
+    "candidate": "Side-feeding times in even dysprosium isotopes",
+    "link": "High-spin structure of normal-deformed bands in 84Zr"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 397,
+   "source": 2768550,
+   "seed": 691334,
+   "candidate": 334640,
+   "link": 791778,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Structural and optical properties of porous ZnO nanorods synthesized by a simple two-step method",
+    "seed": "Optically pumped lasing of ZnO at room temperature",
+    "candidate": "Aluminum oxide nanoparticles as saturable absorber for C-band passively Q-switched fiber laser",
+    "link": "A few-picosecond and high-peak-power passively mode-locked erbium-doped fibre laser based on zinc oxide polyvinyl alcohol film saturable absorber"
+   }
+  },
+  {
+   "kind": "cocitation",
+   "question": 947,
+   "source": 1793975,
+   "seed": 223178,
+   "candidate": 1234744,
+   "link": 670107,
+   "is_answer": 0,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": null,
+    "seed": "Spin state tomography",
+    "candidate": "Tomographic Discord and Quantum Correlations in a System of Qubits",
+    "link": "Subadditivity and Strong Subadditivity Conditions for the Density Matrix of the Five-Level Atom"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1167,
+   "source": 1621397,
+   "seed": 137372,
+   "candidate": 2190713,
+   "link": 406320,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Building magnetic hysteresis in holography",
+    "seed": "A holographic superconductor in an external magnetic field",
+    "candidate": "Non-equilibrium physics at a holographic chiral phase transition",
+    "link": "Gauge theory correlators from non-critical string theory"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 666,
+   "source": 2513971,
+   "seed": 95975,
+   "candidate": 2634942,
+   "link": 2222395,
+   "is_answer": 0,
+   "top10_rank": 7,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Charmonium and bottomonium spectral functions in the vector channel",
+    "seed": "QCD and strongly coupled gauge theories: challenges and perspectives",
+    "candidate": "Heavy neutral pseudoscalar decays into gauge bosons in the Littlest Higgs model",
+    "link": "(De)Constructing Dimensions"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1698,
+   "source": 2647786,
+   "seed": 511186,
+   "candidate": 657070,
+   "link": 544026,
+   "is_answer": 0,
+   "top10_rank": 5,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Robust write operation in Co slotted nanoring",
+    "seed": "Spin-Torque Switching with the Giant Spin Hall Effect of Tantalum",
+    "candidate": "Current-induced dynamics in asymmetric spin valves",
+    "link": "Current-driven excitation of magnetic multilayers"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 838,
+   "source": 1424457,
+   "seed": 48904,
+   "candidate": 997352,
+   "link": 2245189,
+   "is_answer": 0,
+   "top10_rank": 4,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Renormalization properties of a Galilean Wess-Zumino model",
+    "seed": "The electronic properties of graphene",
+    "candidate": "Pure valley and spin polarization current in ferromagnetic graphene junction",
+    "link": "Intrinsic and Rashba spin-orbit interactions in graphene sheets"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1286,
+   "source": 2083980,
+   "seed": 166662,
+   "candidate": 260685,
+   "link": 2430442,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Electron Impact Excitation of S III: An Assessment",
+    "seed": "The flexible atomic code",
+    "candidate": "Electron impact excitation of Fe XIII",
+    "link": "Techniques for the calculation of atomic structures and radiative data including relativistic corrections"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1045,
+   "source": 877094,
+   "seed": 1398974,
+   "candidate": 1350205,
+   "link": 270376,
+   "is_answer": 0,
+   "top10_rank": 6,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Electrically tunable spin diode effect in a tunneling junction of quantum dot*",
+    "seed": "Half-metallic ferromagnets: From band structure to many-body effects",
+    "candidate": "Interactions among magnetic moments in the double perovskites Sr2Fe1+xMo1−xO6",
+    "link": "Continuous excitation of planetary free oscillations by atmospheric disturbances"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1777,
+   "source": 2916844,
+   "seed": 117173,
+   "candidate": 2845809,
+   "link": 1607548,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Photonic zero-energy modes in a metal-based Lieb lattice",
+    "seed": "Artificial flat band systems: from lattice models to experiments",
+    "candidate": "Electron waiting times in hybrid junctions with topological superconductors",
+    "link": "Fault-tolerant quantum computation by anyons"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 419,
+   "source": 1037874,
+   "seed": 204185,
+   "candidate": 1049482,
+   "link": 1801770,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "missing",
+   "titles": {
+    "source": "No hair theorem for massless scalar fields outside asymptotically flat horizonless reflecting compact stars",
+    "seed": "Scalar field condensation behaviors around reflecting shells in Anti-de Sitter spacetimes",
+    "candidate": "Lax pairs on Yang-Baxter deformed backgrounds",
+    "link": null
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1414,
+   "source": 2545634,
+   "seed": 803333,
+   "candidate": 1105785,
+   "link": 2582587,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Control of the emission from electric and magnetic dipoles by gold nanocup antennas",
+    "seed": "Modified spontaneous emission in nanophotonic structures",
+    "candidate": "Light scattering and transmission spectra of the Menger sponge fractal",
+    "link": "Vacuum Rabi splitting with a single quantum dot in a photonic crystal nanocavity"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1865,
+   "source": 726125,
+   "seed": 517711,
+   "candidate": 1291650,
+   "link": 211154,
+   "is_answer": 0,
+   "top10_rank": 5,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Stability of non-proteinogenic amino acids to UV and gamma irradiation",
+    "seed": "Search parameters for the remote detection of extraterrestrial life",
+    "candidate": "Mapping of Titan's tropopause and surface temperatures from Voyager IRIS spectra",
+    "link": "Titan's surface and troposphere, investigated with ground-based, near-infrared observations"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 587,
+   "source": 1504054,
+   "seed": 49671,
+   "candidate": 2021165,
+   "link": 1421365,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Viaggiu entropy and the generalized second law in a flat FLRW universe",
+    "seed": "Gravity and the thermodynamics of horizons",
+    "candidate": "Loop Quantum Gravity and the Meaning of Diffeomorphism Invariance",
+    "link": "Loop Quantum Gravity"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 382,
+   "source": 751617,
+   "seed": 300776,
+   "candidate": 2397552,
+   "link": 1501834,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Laser Acceleration of Highly Energetic Carbon Ions Using a Double-Layer Target Composed of Slightly Underdense Plasma and Ultrathin Foil",
+    "seed": "Ion acceleration by superintense laser-plasma interaction",
+    "candidate": "Performance evaluation of a LYSO-based PET scanner for monitoring of dose delivery in hadrontherapy",
+    "link": "Heavy-ion tumor therapy: Physical and radiobiological benefits"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 554,
+   "source": 1137472,
+   "seed": 560759,
+   "candidate": 1107377,
+   "link": 813606,
+   "is_answer": 0,
+   "top10_rank": 7,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "A unified theory of gravity and electromagnetism: Classical and quantum aspects",
+    "seed": "The cosmological constant and dark energy",
+    "candidate": "Neutrinos and Big Bang Nucleosynthesis",
+    "link": "Cosmological limits to the number of massive leptons"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1444,
+   "source": 1359748,
+   "seed": 408050,
+   "candidate": 1158917,
+   "link": 993792,
+   "is_answer": 0,
+   "top10_rank": 4,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Designing photonic topological insulators with quantum‐spin‐Hall edge states using topology optimization",
+    "seed": "Two-dimensional topological photonics",
+    "candidate": "Electron viscosity, current vortices and negative nonlocal resistance in graphene",
+    "link": "Detecting topological currents in graphene superlattices"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1558,
+   "source": 617288,
+   "seed": 83421,
+   "candidate": 2223888,
+   "link": 2850793,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "High-speed three-dimensional shape measurement based on shifting Gray-code light",
+    "seed": "High-speed three-dimensional shape measurement for dynamic scenes using bi-frequency tripolar pulse-width-modulation fringe projection",
+    "candidate": "Phase-shifting profilometry combined with Gray-code patterns projection: unwrapping error removal by an adaptive median filter",
+    "link": "Optimum frequency selection in multifrequency interferometry"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1614,
+   "source": 2377096,
+   "seed": 1144994,
+   "candidate": 2654065,
+   "link": 220539,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "missing",
+   "titles": {
+    "source": "Jet modification with medium recoil in quark-gluon plasma",
+    "seed": null,
+    "candidate": "(3+1)D hydrodynamic simulation of relativistic heavy-ion collisions",
+    "link": "Review of Particle Physics"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1703,
+   "source": 812952,
+   "seed": 145055,
+   "candidate": 2768644,
+   "link": 1164594,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "The nature and origins of the day-to-day variability in Earth’s surface magnetic field",
+    "seed": "Non-linear interactions between tides and planetary waves resulting in periodic tidal variability",
+    "candidate": "An X-ray and optical study of the new SMC X-ray binary pulsar system SXP7.92 and its probable optical counterpart, AzV285",
+    "link": "Least-squares frequency analysis of unequally spaced data"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 138,
+   "source": 2756052,
+   "seed": 49165,
+   "candidate": 1415038,
+   "link": 2270681,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Wavefront sensing at X-ray free-electron lasers",
+    "seed": "Generation of Lohmann images from binary-phase Talbot array illuminators",
+    "candidate": "Analysis of the Lau effect using Walsh functions",
+    "link": "Theory of Fresnel Images I Plane Periodic Objects in Monochromatic Light*"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1467,
+   "source": 152074,
+   "seed": 1366208,
+   "candidate": 2210803,
+   "link": 1306654,
+   "is_answer": 0,
+   "top10_rank": 3,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Band structure in a one-dimensional photonic crystal with a defect of Ga1−xAlxAs",
+    "seed": "Dependence of the transmittance spectrum on temperature and thickness of superconducting defects coupled in dielectric one-dimensional photonic crystals",
+    "candidate": "Detailed experimental analysis of the structural fluorescence in the butterfly Morpho sulkowskyi (Nymphalidae)",
+    "link": "Inhibited Spontaneous Emission in Solid-State Physics and Electronics"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 457,
+   "source": 1771587,
+   "seed": 106404,
+   "candidate": 2514914,
+   "link": 744075,
+   "is_answer": 1,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Does boundary distinguish complexities?",
+    "seed": "Aspects of AdS/BCFT",
+    "candidate": "Holographic Dual of a Boundary Conformal Field Theory",
+    "link": "Holography and defect conformal field theories"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 608,
+   "source": 1778635,
+   "seed": 463519,
+   "candidate": 1552524,
+   "link": 2666328,
+   "is_answer": 0,
+   "top10_rank": 1,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "not_confirmed",
+   "titles": {
+    "source": "Destabilization of Local Minima in Analog Spin Systems by Correction of Amplitude Heterogeneity",
+    "seed": "Coherent Ising machine based on degenerate optical parametric oscillators",
+    "candidate": "Dynamically protected cat-qubits: a new paradigm for universal quantum computation",
+    "link": "Non-equilibrium Transitions in Sub/Second Harmonic Generation"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1851,
+   "source": 2017438,
+   "seed": 506104,
+   "candidate": 439985,
+   "link": 1236482,
+   "is_answer": 0,
+   "top10_rank": 4,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Ultra-low noise magnetic field for quantum gases",
+    "seed": "Feshbach resonances in ultracold gases",
+    "candidate": "Microwave-induced Evaporation in a Crossed Dipole Trap",
+    "link": "Observation of Bose-Einstein Condensation in a Dilute Atomic Vapor"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1625,
+   "source": 1093882,
+   "seed": 478892,
+   "candidate": 2128896,
+   "link": 1978891,
+   "is_answer": 1,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Probing gravity by holding atoms for 20 seconds",
+    "seed": "A precision measurement of the gravitational redshift by the interference of matter waves",
+    "candidate": "Space-borne Bose–Einstein condensation for precision interferometry",
+    "link": "Testing General Relativity with Atom Interferometry"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1643,
+   "source": 2378098,
+   "seed": 58545,
+   "candidate": 684915,
+   "link": 1984671,
+   "is_answer": 0,
+   "top10_rank": 2,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Revisiting constraints on asteroid-mass primordial black holes as dark matter candidates",
+    "seed": "Dark Energy Survey Year 1 results: Cosmological constraints from cosmic shear",
+    "candidate": "GALAXY CLUSTERING IN THE NEWFIRM MEDIUM BAND SURVEY: THE RELATIONSHIP BETWEEN STELLAR MASS AND DARK MATTER HALO MASS AT 1 < z < 2",
+    "link": "GALAXY CLUSTERING IN THE COMPLETED SDSS REDSHIFT SURVEY: THE DEPENDENCE ON COLOR AND LUMINOSITY"
+   }
+  },
+  {
+   "kind": "coupling",
+   "question": 1224,
+   "source": 696278,
+   "seed": 420699,
+   "candidate": 960399,
+   "link": 132431,
+   "is_answer": 0,
+   "top10_rank": 6,
+   "raw_edges_ok": true,
+   "year_ok": true,
+   "openalex": "confirmed",
+   "titles": {
+    "source": "Linear growth index of matter perturbations in Rastall gravity",
+    "seed": "The growth index of matter perturbations using the clustering of dark energy",
+    "candidate": "PICS: SIMULATIONS OF STRONG GRAVITATIONAL LENSING IN GALAXY CLUSTERS",
+    "link": "SEVEN-YEARWILKINSON MICROWAVE ANISOTROPY PROBE(WMAP) OBSERVATIONS: COSMOLOGICAL INTERPRETATION"
+   }
+  }
+ ]
+}
