@@ -73,6 +73,7 @@ Run after `ogb_experiment.py` has built the caches under `data/ogb/`:
 .venv/bin/python strict/08_final.py           # all methods in one run: tables, slices, cases
 .venv/bin/python strict/09_outdeg_check.py    # sanity check: reference count alone does not explain coupling
 .venv/bin/python strict/10_official_all.py    # every method on the official graph, same questions
+.venv/bin/python strict/11_judge_checks.py    # robustness: question samples, random known refs, harder negatives, CIs
 ```
 
 Co-citation and bibliographic coupling are both computed from the strict graph; the report's final method averages
